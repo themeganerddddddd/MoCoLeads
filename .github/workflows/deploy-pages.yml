@@ -8,24 +8,31 @@ on:
       - "data/**"
       - ".github/workflows/deploy-pages.yml"
   workflow_dispatch:
+  workflow_run:
+    workflows: [Update federal contracts]
+    branches: [main]
+    types: [completed]
 
 permissions:
   contents: read
   pages: write
   id-token: write
 
-concurrency:
-  group: pages
-  cancel-in-progress: true
-
 jobs:
   deploy:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    concurrency:
+      group: pages
+      cancel-in-progress: true
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          # The updater pushes its data commit after the triggering run checks out its own SHA.
+          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.sha }}
       - name: Assemble static Pages artifact
         run: |
           mkdir -p _site/data
