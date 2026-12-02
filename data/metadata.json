@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01T15:16:56Z",
+  "last_updated": "2026-12-02T09:03:03Z",
   "sources_checked": [
     "War.gov",
     "USAspending",
@@ -24,27 +24,27 @@
       "rss_status": 200,
       "discovery_method": "rss",
       "announcements_discovered": 20,
-      "article_requests": 15,
+      "article_requests": 16,
       "article_http_successes": 0,
-      "browser_attempts": 15,
+      "browser_attempts": 16,
       "browser_successes": 0,
       "structured_fallback_status": 200,
-      "structured_fallback_awards": 25,
-      "unresolved_announcements": 13,
+      "structured_fallback_awards": 24,
+      "unresolved_announcements": 14,
       "status": "partial",
-      "records_retrieved": 25,
-      "moco_matches": 2
+      "records_retrieved": 24,
+      "moco_matches": 1
     },
     "usaspending": {
       "status": "success",
-      "records_retrieved": 169,
-      "known_company_matches": 5,
-      "county_discovery_matches": 99,
-      "place_of_performance_matches": 65,
-      "outside_company_performance_matches": 65,
+      "records_retrieved": 93,
+      "known_company_matches": 3,
+      "county_discovery_matches": 59,
+      "place_of_performance_matches": 31,
+      "outside_company_performance_matches": 31,
       "place_of_performance_lookback_days": 7,
-      "new_entities_discovered": 64,
-      "moco_matches": 104
+      "new_entities_discovered": 35,
+      "moco_matches": 62
     },
     "nasa": {
       "records_retrieved": 0,
