@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02T09:03:03Z",
+  "last_updated": "2026-12-03T13:28:47Z",
   "sources_checked": [
     "War.gov",
     "USAspending",
@@ -24,9 +24,9 @@
       "rss_status": 200,
       "discovery_method": "rss",
       "announcements_discovered": 20,
-      "article_requests": 16,
+      "article_requests": 17,
       "article_http_successes": 0,
-      "browser_attempts": 16,
+      "browser_attempts": 17,
       "browser_successes": 0,
       "structured_fallback_status": 200,
       "structured_fallback_awards": 24,
@@ -37,14 +37,14 @@
     },
     "usaspending": {
       "status": "success",
-      "records_retrieved": 93,
-      "known_company_matches": 3,
-      "county_discovery_matches": 59,
-      "place_of_performance_matches": 31,
-      "outside_company_performance_matches": 31,
+      "records_retrieved": 198,
+      "known_company_matches": 0,
+      "county_discovery_matches": 104,
+      "place_of_performance_matches": 94,
+      "outside_company_performance_matches": 94,
       "place_of_performance_lookback_days": 7,
-      "new_entities_discovered": 35,
-      "moco_matches": 62
+      "new_entities_discovered": 66,
+      "moco_matches": 104
     },
     "nasa": {
       "records_retrieved": 0,
@@ -62,7 +62,7 @@
       "moco_matches": 0
     },
     "darpa": {
-      "records_retrieved": 1,
+      "records_retrieved": 0,
       "moco_matches": 0
     },
     "sam": {
@@ -72,20 +72,20 @@
       "moco_matches": 0
     }
   },
-  "record_count": 13360,
+  "record_count": 13440,
   "market_counts": {
-    "moco_company": 676,
-    "outside_company_working_in_moco": 6353,
-    "moco_company_working_in_moco": 6331
+    "moco_company": 714,
+    "moco_company_working_in_moco": 6343,
+    "outside_company_working_in_moco": 6383
   },
   "contact_stats": {
-    "companies_examined": 3065,
-    "company_contacts_found": 2375,
-    "named_company_contacts": 2375,
+    "companies_examined": 3078,
+    "company_contacts_found": 2388,
+    "named_company_contacts": 2388,
     "company_contacts_with_email": 7,
     "gsa_contacts": 7,
     "generic_contacts": 0,
-    "sam_poc_names_found_this_run": 97,
+    "sam_poc_names_found_this_run": 96,
     "federal_award_contacts": 0
   },
   "disclosed_value_note": "Totals include disclosed amounts only."
