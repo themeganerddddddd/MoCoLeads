@@ -1,5 +1,106 @@
 [
   {
+    "id": "moco-8de77a1260a58843",
+    "announcement_date": "2026-12-04",
+    "action_date": "2026-12-04",
+    "company": {
+      "company_id": "bae-systems-inc-rockville",
+      "canonical_name": "BAE Systems Inc.",
+      "legal_name": "BAE Systems Inc.",
+      "uei": null,
+      "ultimate_parent": "BAE Systems plc",
+      "hq_city": "Rockville",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.9,
+      "moco_city": "Rockville",
+      "moco_basis": "verified_local_legal_entity",
+      "moco_confidence": 0.9
+    },
+    "award": {
+      "amount": 1685748,
+      "amount_display": "$1.7M",
+      "agency": "Department of Defense",
+      "subagency": "Navy",
+      "contract_number": "N0002427C4412",
+      "award_id": null,
+      "description": "BAE Systems Maritime Solutions, San Diego, California, is awarded a $1,685,748 firm-fixed-price contract action (N0002427C4412) for maintenance, modernization, and repair of the USS John P Murtha (LPD 26) Fiscal 2027 Docking Selected Restricted Availability. The scope of this acquisition includes all labor, supervision, equipment, production, testing, facilities, and quality assurance necessary to prepare for and accomplish the Chief of Naval Operations Availability for critical modernization, maintenance, and repair programs. This contract includes options which, if exercised, would bring the cumulative value of this contract to $132,646,902. Work will be performed in San Diego, California, and is expected to be completed by August 2028. Fiscal 2027 other procurement, (Navy) funds in the amount of $1,609,788 (95.5%); and fiscal 2027 operations and maintenance, (Navy) funds in the amount of $75,960 (4.5%), are obligated, of which $75,960 will expire at the end of the current fiscal year. This contract was competitively procured using full and open competition via the System for Award website, with two offers received. Portfolio Acquisition Executive Maritime, Washington, D.C., is the contracting activity.",
+      "naics": null,
+      "psc": null,
+      "award_type": "Contract",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": "Contract",
+      "contract_type": "firm-fixed-price",
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": "BAE Systems Maritime Solutions, San Diego, California, is awarded a $1,685,748 firm-fixed-price contract action (N0002427C4412) for maintenance, modernization, and repair of the USS John P Murtha (LPD 26) Fiscal 2027 Docking Selected Restricted Availability. The scope of this acquisition includes all labor, supervision, equipment, production, testing, facilities, and quality assurance necessary to prepare for and accomplish the Chief of Naval Operations Availability for critical modernization, maintenance, and repair programs. This contract includes options which, if exercised, would bring the cumulative value of this contract to $132,646,902. Work will be performed in San Diego, California, and is expected to be completed by August 2028. Fiscal 2027 other procurement, (Navy) funds in the amount of $1,609,788 (95.5%); and fiscal 2027 operations and maintenance, (Navy) funds in the amount of $75,960 (4.5%), are obligated, of which $75,960 will expire at the end of the current fiscal year. This contract was competitively procured using full and open competition via the System for Award website, with two offers received. Portfolio Acquisition Executive Maritime, Washington, D.C., is the contracting activity."
+    },
+    "location": {
+      "recipient_location": "San Diego, California",
+      "place_of_performance": "San Diego, California",
+      "work_locations": [
+        "San Diego, California"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Defense",
+      "secondary": []
+    },
+    "source": {
+      "name": "War.gov",
+      "source_type": "announcement",
+      "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4669283/contracts-for-dec-4-2026/",
+      "retrieved_at": "2026-12-05T19:16:58Z",
+      "announcement_date": "2026-12-04",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "War.gov",
+        "source_type": "announcement",
+        "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4669283/contracts-for-dec-4-2026/",
+        "retrieved_at": "2026-12-05T19:16:58Z",
+        "announcement_date": "2026-12-04",
+        "primary": true
+      },
+      {
+        "name": "Pipeworx",
+        "source_type": "retrieval_fallback",
+        "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
+        "retrieved_at": "2026-12-05T19:16:58Z",
+        "announcement_date": "2026-12-04",
+        "primary": false
+      }
+    ],
+    "match": {
+      "method": "alias_prefix",
+      "registry_company_id": "bae-systems-inc-rockville"
+    },
+    "contacts": {
+      "company": null,
+      "federal": null
+    },
+    "retrieval": {
+      "discovery_method": "war_rss",
+      "content_method": "pipeworx_fallback"
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
     "id": "moco-d828788767e61f82",
     "announcement_date": "2026-12-03",
     "action_date": "2026-12-03",
@@ -71,7 +172,7 @@
         "name": "War.gov",
         "source_type": "announcement",
         "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4668394/contracts-for-dec-3-2026/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-03",
         "primary": true
       },
@@ -79,7 +180,7 @@
         "name": "Pipeworx",
         "source_type": "retrieval_fallback",
         "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-03",
         "primary": false
       }
@@ -301,7 +402,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571PS27F68006_7571_75N98023D00023_7529/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -404,7 +505,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N91022F00030_7529_HHSN261201700002B_7529/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -507,7 +608,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_124PSA27F0142_1205_47QSHA23D0001_4732/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -610,7 +711,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H70426P00003_7527_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -713,7 +814,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1605TA21F00068_1605_1605TA20A0002_1605/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -820,7 +921,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N97025F00016_7529_GS28F0025W_4730/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -923,7 +1024,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5227F0030_4740_47PM0525D0008_4740/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -1026,7 +1127,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47HAA024F0130_4773_47QTCB21D0025_4732/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -1129,7 +1230,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00188_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -1232,7 +1333,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2032H325F00081_2001_2032H321A00010_2001/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -1335,7 +1436,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C24523C0041_3600_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -1438,7 +1539,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M325F0139_1330_1305M423DNEEA0008_1330/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -1541,7 +1642,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00170_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -1644,7 +1745,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_140D0424F1321_1406_140D0424D0019_1406/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -1747,7 +1848,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70FA4024F00000348_7022_70FA4022A00000011_7022/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -1850,7 +1951,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_88310327F00036_8800_88310326D00001_8800/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -1953,7 +2054,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75P00119P00139_7570_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -2056,7 +2157,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00178_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -2159,7 +2260,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_91990025C0007_9100_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -2262,7 +2363,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00452_6920_6973GH26D00022_6920/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -2365,7 +2466,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99025F00022_7529_75N99024A00004_7529/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       },
@@ -2484,7 +2585,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_DTFAWA16C00021_6920_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
+        "retrieved_at": "2026-12-05T19:16:58Z",
         "announcement_date": "2026-12-02",
         "primary": true
       }
@@ -2510,108 +2611,5 @@
     "market_relationship": "moco_company",
     "recipient_in_moco": true,
     "performance_in_moco": false
-  },
-  {
-    "id": "moco-2e9a45ff448f0dd1",
-    "announcement_date": "2026-12-02",
-    "action_date": "2026-12-02",
-    "company": {
-      "company_id": "uei-td61mk28ew53",
-      "canonical_name": "AVASMA ONE LLC",
-      "legal_name": "AVASMA ONE LLC",
-      "uei": "TD61MK28EW53",
-      "ultimate_parent": null,
-      "hq_city": "WYLIE",
-      "hq_state": null,
-      "hq_county": null,
-      "hq_verified": false,
-      "hq_status": "not_moco",
-      "hq_confidence": 0.0,
-      "moco_city": "WYLIE",
-      "moco_basis": null,
-      "moco_confidence": 0.0
-    },
-    "award": {
-      "amount": 31525.0,
-      "amount_display": "$31.5K",
-      "agency": "Department of Health and Human Services",
-      "subagency": "Office of the Assistant Secretary for Financial Resources",
-      "contract_number": "7571TE27P00007",
-      "award_id": "7571TE27P00007",
-      "description": "THIS IS THE RENEWAL OF MEN & MICE MICETRO IPAM & DHCP ONLY SUPPORTING CENTRALIZED MANAGEMENT OF APPROXIMATELY 23,000 IP ADDRESSES ACROSS NIAID INFRASTRUCTURE SYSTEMS. THE PLATFORM PROVIDES INTEGRATED CONTROL OF DYNAMIC HOST CONFIGURATION PROT",
-      "naics": "541519",
-      "psc": "7B22",
-      "award_type": "PURCHASE ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "WYLIE, TX",
-      "place_of_performance": "BETHESDA, MD",
-      "work_locations": [
-        "BETHESDA, MD"
-      ],
-      "recipient_moco_evidence": null,
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Software / IT",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27P00007_7571_-NONE-_-NONE-/",
-      "retrieved_at": "2026-12-04T19:44:22Z",
-      "announcement_date": "2026-12-02",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27P00007_7571_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-04T19:44:22Z",
-        "announcement_date": "2026-12-02",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": null,
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "abidin v tas",
-        "title": "CEO",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/TD61MK28EW53/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "outside_company_working_in_moco",
-    "recipient_in_moco": false,
-    "performance_in_moco": true
   }
 ]
