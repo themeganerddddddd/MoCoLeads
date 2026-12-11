@@ -1,8 +1,1683 @@
 [
   {
-    "id": "moco-fdebef095958556e",
-    "announcement_date": "2026-12-07",
+    "id": "moco-75a419282ca3bdb9",
+    "announcement_date": "2026-12-10",
+    "action_date": "2026-12-10",
+    "company": {
+      "company_id": "name-oshkosh-defense",
+      "canonical_name": "Oshkosh Defense LLC",
+      "legal_name": "Oshkosh Defense LLC",
+      "uei": null,
+      "ultimate_parent": null,
+      "hq_city": null,
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": null,
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 15086629,
+      "amount_display": "$15.1M",
+      "agency": "Department of Defense",
+      "subagency": "Navy",
+      "contract_number": "M67854-27-F-1003",
+      "award_id": null,
+      "description": "Oshkosh Defense LLC, Oshkosh, Wisconsin, is awarded a $15,086,629 hybrid, firm-fixed-price, cost-plus-fixed-fee, delivery order for the procurement of engineering and logistics support services for the Navy/Marine Expeditionary Ship Interdiction System program throughout 2027. Work will be performed in Oshkosh, Wisconsin (60%); Alexandria, Virginia (10%); Gaithersburg, Maryland (10%); Waukesha, Wisconsin (10%); Twentynine Palms, California (5%); and Manila, Philippines (5%). Work is expected to be completed in December 2027. Fiscal 2025 procurement (Marine Corps) funds in the amount of $571,941 will be obligated at the time of the award and will expire at the end of the current fiscal year. Fiscal 2026 research, development, test and engineering funds in the amount of $1,597,383 will be obligated at the time of the award and will expire at the end of the current fiscal year. Fiscal 2027 procurement (Marine Corps) funds in the amount of $2,207,455 will be obligated at the time of the award and will not expire at the end of the current fiscal year. Fiscal 2027 operations and maintenance, Marine Corps funds in the amount of $3,009,939 will be obligated at the time of award and will expire at the end of the current fiscal year. This action is a sole source delivery order in accordance with 10 U.S. Code 3403(c). Marine Corps Systems Command, Quantico, Virginia, is the contracting activity (M67854-27-F-1003).",
+      "naics": null,
+      "psc": null,
+      "award_type": "Contract",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": "Contract",
+      "contract_type": "firm-fixed-price",
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": "Marine Corps Systems Command, Quantico, Virginia,",
+      "funding": [],
+      "raw_description": "Oshkosh Defense LLC, Oshkosh, Wisconsin, is awarded a $15,086,629 hybrid, firm-fixed-price, cost-plus-fixed-fee, delivery order for the procurement of engineering and logistics support services for the Navy/Marine Expeditionary Ship Interdiction System program throughout 2027. Work will be performed in Oshkosh, Wisconsin (60%); Alexandria, Virginia (10%); Gaithersburg, Maryland (10%); Waukesha, Wisconsin (10%); Twentynine Palms, California (5%); and Manila, Philippines (5%). Work is expected to be completed in December 2027. Fiscal 2025 procurement (Marine Corps) funds in the amount of $571,941 will be obligated at the time of the award and will expire at the end of the current fiscal year. Fiscal 2026 research, development, test and engineering funds in the amount of $1,597,383 will be obligated at the time of the award and will expire at the end of the current fiscal year. Fiscal 2027 procurement (Marine Corps) funds in the amount of $2,207,455 will be obligated at the time of the award and will not expire at the end of the current fiscal year. Fiscal 2027 operations and maintenance, Marine Corps funds in the amount of $3,009,939 will be obligated at the time of award and will expire at the end of the current fiscal year. This action is a sole source delivery order in accordance with 10 U.S. Code 3403(c). Marine Corps Systems Command, Quantico, Virginia, is the contracting activity (M67854-27-F-1003)."
+    },
+    "location": {
+      "recipient_location": "Oshkosh, Wisconsin",
+      "place_of_performance": "Oshkosh, Wisconsin (60%); Alexandria, Virginia (10%); Gaithersburg, Maryland (10%); Waukesha, Wisconsin (10%); Twentynine Palms, California (5%); Manila, Philippines (5%)",
+      "work_locations": [
+        "Oshkosh, Wisconsin (60%)",
+        "Alexandria, Virginia (10%)",
+        "Gaithersburg, Maryland (10%)",
+        "Waukesha, Wisconsin (10%)",
+        "Twentynine Palms, California (5%)",
+        "Manila, Philippines (5%)"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.85,
+        "reason": "official place of performance city: Gaithersburg, Maryland"
+      }
+    },
+    "classification": {
+      "primary": "Defense",
+      "secondary": []
+    },
+    "source": {
+      "name": "War.gov",
+      "source_type": "announcement",
+      "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4673099/contracts-for-dec-10-2026/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-10",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "War.gov",
+        "source_type": "announcement",
+        "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4673099/contracts-for-dec-10-2026/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-10",
+        "primary": true
+      },
+      {
+        "name": "Pipeworx",
+        "source_type": "retrieval_fallback",
+        "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-10",
+        "primary": false
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": null,
+      "federal": null
+    },
+    "retrieval": {
+      "discovery_method": "war_rss",
+      "content_method": "pipeworx_fallback"
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-1cf8280de51efffe",
+    "announcement_date": "2026-12-09",
     "action_date": "2026-12-07",
+    "company": {
+      "company_id": "lockheed-martin",
+      "canonical_name": "Lockheed Martin",
+      "legal_name": "Lockheed Martin Corporation",
+      "uei": "NMHFLDYJJ4C5",
+      "ultimate_parent": null,
+      "hq_city": "Bethesda",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": true,
+      "hq_status": "verified",
+      "hq_confidence": 1.0,
+      "moco_city": "Bethesda",
+      "moco_basis": "verified_hq",
+      "moco_confidence": 1.0
+    },
+    "award": {
+      "amount": 16915196,
+      "amount_display": "$16.9M",
+      "agency": "Department of Defense",
+      "subagency": "Navy",
+      "contract_number": "N00024-26-C-5341",
+      "award_id": null,
+      "description": "ship integration and test of the Aegis Weapon System",
+      "naics": null,
+      "psc": null,
+      "award_type": "Modification",
+      "expected_completion": "December 2027",
+      "expected_completion_date": null,
+      "award_date": "2026-12-07",
+      "action_type": "Modification",
+      "contract_type": "cost-plus-fixed-fee",
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": "Lockheed Martin Rotary and Mission Systems, Moorestown, New Jersey (N00024-26-C-5341), was awarded a $16,915,196 cost-plus-fixed-fee modification to a previously awarded contract to exercise an option item for ship integration and test of the Aegis Weapon System"
+    },
+    "location": {
+      "recipient_location": "Moorestown, New Jersey",
+      "place_of_performance": "Moorestown, New Jersey (44%); San Diego, California (19%); Norfolk, Virginia (18%); Bath, Maine (10%); Pascagoula, Mississippi (9%)",
+      "work_locations": [
+        "Moorestown, New Jersey (44%)",
+        "San Diego, California (19%)",
+        "Norfolk, Virginia (18%)",
+        "Bath, Maine (10%)",
+        "Pascagoula, Mississippi (9%)"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Defense",
+      "secondary": []
+    },
+    "source": {
+      "name": "War.gov",
+      "source_type": "announcement",
+      "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-09",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "War.gov",
+        "source_type": "announcement",
+        "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4672452/contracts-for-dec-9-2026/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-09",
+        "primary": true
+      },
+      {
+        "name": "Pipeworx",
+        "source_type": "retrieval_fallback",
+        "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-09",
+        "primary": false
+      }
+    ],
+    "match": {
+      "method": "alias_prefix",
+      "registry_company_id": "lockheed-martin"
+    },
+    "contacts": {
+      "company": {
+        "name": "Alliant 2 Federal Contracting",
+        "title": "Federal contract contact",
+        "email": "Alliant2.gr-lm@lmco.com",
+        "phone": "(703) 367-6636",
+        "contact_type": "federal_contracting",
+        "contact_quality": "high",
+        "source_name": "GSA eLibrary",
+        "source_url": "https://www.gsaelibrary.gsa.gov/ElibMain/contractorInfo.do?contractNumber=47QTCK18D0002&contractorName=LOCKHEED+MARTIN+CORPORATION&executeQuery=YES",
+        "verified_date": "2026-10-08"
+      },
+      "federal": null
+    },
+    "retrieval": {
+      "discovery_method": "war_rss",
+      "content_method": "pipeworx_fallback"
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-ff61826992fb46c8",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-ckv2l9gzkjk3",
+      "canonical_name": "DELOITTE CONSULTING LLP",
+      "legal_name": "DELOITTE CONSULTING LLP",
+      "uei": "CKV2L9GZKJK3",
+      "ultimate_parent": null,
+      "hq_city": "ARLINGTON",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "ARLINGTON",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 0.0,
+      "amount_display": "$0",
+      "agency": "Department of the Interior",
+      "subagency": "Departmental Offices",
+      "contract_number": "140D0423F1043",
+      "award_id": "140D0423F1043",
+      "description": "NIAAA BUSINESS MANAGEMENT SYSTEM SUPPORT SERVICES",
+      "naics": "541690",
+      "psc": "DA01",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ARLINGTON, VA",
+      "place_of_performance": "BETHESDA, MD",
+      "work_locations": [
+        "BETHESDA, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_140D0423F1043_1406_140D0421D0006_1406/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_140D0423F1043_1406_140D0421D0006_1406/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Kelly Irreno",
+        "title": null,
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/CKV2L9GZKJK3/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-ff401801fd958147",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-kgxjzflxj3h5",
+      "canonical_name": "THERMO ELECTRON NORTH AMERICA LLC",
+      "legal_name": "THERMO ELECTRON NORTH AMERICA LLC",
+      "uei": "KGXJZFLXJ3H5",
+      "ultimate_parent": null,
+      "hq_city": "FITCHBURG",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "FITCHBURG",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 19553.0,
+      "amount_display": "$19.6K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "National Institutes of Health",
+      "contract_number": "75N98027P00201",
+      "award_id": "75N98027P00201",
+      "description": "NIDDK: SERVICE: SQ EMSINGLE QUADMS COVERAGE: ESSENTIAL PLAN LSMS - SEVERABLE",
+      "naics": "334516",
+      "psc": "J066",
+      "award_type": "PURCHASE ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "FITCHBURG, WI",
+      "place_of_performance": "BETHESDA, MD",
+      "work_locations": [
+        "BETHESDA, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00201_7529_-NONE-_-NONE-/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00201_7529_-NONE-_-NONE-/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Linda Wanke",
+        "title": "Contracts Specialist",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/KGXJZFLXJ3H5/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-fb55388c7e188765",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-slxhvaaj2s68",
+      "canonical_name": "IMSOLUTIONS, LLC",
+      "legal_name": "IMSOLUTIONS, LLC",
+      "uei": "SLXHVAAJ2S68",
+      "ultimate_parent": null,
+      "hq_city": "DUMFRIES",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "DUMFRIES",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": -463097.77,
+      "amount_display": "$-463.1K",
+      "agency": "Department of Commerce",
+      "subagency": "National Oceanic and Atmospheric Administration",
+      "contract_number": "1305M421FNAAJ0059",
+      "award_id": "1305M421FNAAJ0059",
+      "description": "DE-OBLIGATION OF EXCESS FUNDS AND CLOSEOUT",
+      "naics": "541611",
+      "psc": "R799",
+      "award_type": "BPA CALL",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "DUMFRIES, VA",
+      "place_of_performance": "SILVER SPRING, MD",
+      "work_locations": [
+        "SILVER SPRING, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Professional Services",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M421FNAAJ0059_1330_1305M420ANAAJ0126_1330/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M421FNAAJ0059_1330_1305M420ANAAJ0126_1330/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Martin Langaigne",
+        "title": "VP, Operations & Contracts",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/SLXHVAAJ2S68/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-ec6e07ccb6878a19",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-gwukv742lae6",
+      "canonical_name": "THE EFFICIENCY GROUP LLC",
+      "legal_name": "THE EFFICIENCY GROUP LLC",
+      "uei": "GWUKV742LAE6",
+      "ultimate_parent": null,
+      "hq_city": "ARLINGTON",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "ARLINGTON",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 273315.0,
+      "amount_display": "$273.3K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "Office of the Assistant Secretary for Financial Resources",
+      "contract_number": "7571PS27F80002",
+      "award_id": "7571PS27F80002",
+      "description": "NHLBI PROCESS IMPROVEMENT AND OPERATIONAL SUPPORT SERVICES",
+      "naics": "611430",
+      "psc": "R499",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ARLINGTON, VA",
+      "place_of_performance": "ROCKVILLE, MD",
+      "work_locations": [
+        "ROCKVILLE, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Professional Services",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571PS27F80002_7571_47QRAA19D0029_4732/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571PS27F80002_7571_47QRAA19D0029_4732/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Frank J Vega",
+        "title": "President",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/GWUKV742LAE6/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-e943947a104c95e8",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-hq6bejmmeyj3",
+      "canonical_name": "ASRC FEDERAL ADVANCED RESEARCH, LLC",
+      "legal_name": "ASRC FEDERAL ADVANCED RESEARCH, LLC",
+      "uei": "HQ6BEJMMEYJ3",
+      "ultimate_parent": null,
+      "hq_city": "BELTSVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "BELTSVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": -686923.08,
+      "amount_display": "$-686.9K",
+      "agency": "Department of Transportation",
+      "subagency": "Federal Aviation Administration",
+      "contract_number": "6973GH26F00438",
+      "award_id": "6973GH26F00438",
+      "description": "SECOND LEVEL ENGINEERING SUPPORT SERVICES FOR AJW-143",
+      "naics": "541330",
+      "psc": "J017",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "BELTSVILLE, MD",
+      "place_of_performance": "OKLAHOMA CITY, OK",
+      "work_locations": [
+        "OKLAHOMA CITY, OK"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00438_6920_6973GH26D00022_6920/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00438_6920_6973GH26D00022_6920/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Monica Rust",
+        "title": "Director of Contracts",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/HQ6BEJMMEYJ3/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-dfa72c017a25878d",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-ca6ptfd9gkk3",
+      "canonical_name": "FEDSTORE CORPORATION",
+      "legal_name": "FEDSTORE CORPORATION",
+      "uei": "CA6PTFD9GKK3",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 10705.88,
+      "amount_display": "$10.7K",
+      "agency": "Department of Veterans Affairs",
+      "subagency": "Department of Veterans Affairs",
+      "contract_number": "36C26023F0085",
+      "award_id": "36C26023F0085",
+      "description": "LYNX SOFTWARE SYSTEM SUPPORT, OY4 EXERCISED",
+      "naics": "541519",
+      "psc": "S211",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "SEATTLE, WA",
+      "work_locations": [
+        "SEATTLE, WA"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C26023F0085_3600_NNG15SD21B_8000/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C26023F0085_3600_NNG15SD21B_8000/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "ANDREW CAYOUETTE",
+        "title": "EVP",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/CA6PTFD9GKK3/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-dd3464891e029bbb",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-nuaytcl5hmh7",
+      "canonical_name": "P17 SOLUTIONS LLC",
+      "legal_name": "P17 SOLUTIONS LLC",
+      "uei": "NUAYTCL5HMH7",
+      "ultimate_parent": null,
+      "hq_city": "DERWOOD",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "DERWOOD",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 69902.91,
+      "amount_display": "$69.9K",
+      "agency": "Department of Transportation",
+      "subagency": "Federal Aviation Administration",
+      "contract_number": "693KA924F00139",
+      "award_id": "693KA924F00139",
+      "description": "FUNDING",
+      "naics": "541511",
+      "psc": "R499",
+      "award_type": "BPA CALL",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "DERWOOD, MD",
+      "place_of_performance": "WASHINGTON, DC",
+      "work_locations": [
+        "WASHINGTON, DC"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_693KA924F00139_6920_693KA922A00140_6920/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_693KA924F00139_6920_693KA922A00140_6920/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Duy Duong",
+        "title": null,
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/NUAYTCL5HMH7/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-d9d921ce6a015419",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-cge8abmzlzn9",
+      "canonical_name": "ADVANCED COMPUTER CONCEPTS, INC.",
+      "legal_name": "ADVANCED COMPUTER CONCEPTS, INC.",
+      "uei": "CGE8ABMZLZN9",
+      "ultimate_parent": null,
+      "hq_city": "MC LEAN",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "MC LEAN",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 16899.34,
+      "amount_display": "$16.9K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "Office of the Assistant Secretary for Financial Resources",
+      "contract_number": "7571TE27F80062",
+      "award_id": "7571TE27F80062",
+      "description": "COBALT STRIKE WITH OUTFLANK SOFTWARE RENEWAL - NIH/OD",
+      "naics": "541519",
+      "psc": "7A21",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "MC LEAN, VA",
+      "place_of_performance": "BETHESDA, MD",
+      "work_locations": [
+        "BETHESDA, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80062_7571_NNG15SD60B_8000/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80062_7571_NNG15SD60B_8000/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Azher Salikuddin",
+        "title": null,
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/CGE8ABMZLZN9/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-d8862f5553c36dbb",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-mjbfx1kj7ky1",
+      "canonical_name": "MELE ASSOCIATES INC",
+      "legal_name": "MELE ASSOCIATES INC",
+      "uei": "MJBFX1KJ7KY1",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 135000.0,
+      "amount_display": "$135K",
+      "agency": "Department of Energy",
+      "subagency": "Department of Energy",
+      "contract_number": "89233125FNA400698",
+      "award_id": "89233125FNA400698",
+      "description": "TSCM, TEMPEST FOR DEFENSE NUCLEAR SECURITY ORGANIZATION (NA-70)",
+      "naics": "541330",
+      "psc": "R425",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "WASHINGTON, DC",
+      "work_locations": [
+        "WASHINGTON, DC"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Professional Services",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_89233125FNA400698_8900_GS00F243CA_4732/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_89233125FNA400698_8900_GS00F243CA_4732/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Kimi Murakami",
+        "title": "Chief Legal Officer",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/MJBFX1KJ7KY1/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-cde9a52cb505099c",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-hmxcqj8adnl7",
+      "canonical_name": "ACCESSAGILITY LLC",
+      "legal_name": "ACCESSAGILITY LLC",
+      "uei": "HMXCQJ8ADNL7",
+      "ultimate_parent": null,
+      "hq_city": "MCLEAN",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "MCLEAN",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 123662.84,
+      "amount_display": "$123.7K",
+      "agency": "Consumer Product Safety Commission",
+      "subagency": "Consumer Product Safety Commission",
+      "contract_number": "61320626F0010",
+      "award_id": "61320626F0010",
+      "description": "RELATIVITYONE GOVERNMENT SOFTWARE LICENSES",
+      "naics": "541519",
+      "psc": "7A21",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "MCLEAN, VA",
+      "place_of_performance": "BETHESDA, MD",
+      "work_locations": [
+        "BETHESDA, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_61320626F0010_6100_NNG15SC23B_8000/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_61320626F0010_6100_NNG15SC23B_8000/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "ZAIB KALEEM",
+        "title": null,
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/HMXCQJ8ADNL7/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-be9937002f135211",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-wn6ng8l4cm46",
+      "canonical_name": "INFORMATION SYSTEMS & NETWORKS CORPORATION",
+      "legal_name": "INFORMATION SYSTEMS & NETWORKS CORPORATION",
+      "uei": "WN6NG8L4CM46",
+      "ultimate_parent": null,
+      "hq_city": "BETHESDA",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "BETHESDA",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 14608466.2,
+      "amount_display": "$14.6M",
+      "agency": "Department of Housing and Urban Development",
+      "subagency": "Department of Housing and Urban Development",
+      "contract_number": "86614327C00001",
+      "award_id": "86614327C00001",
+      "description": "SEC HELD BRIDGE (NON HECM)",
+      "naics": "522390",
+      "psc": "R710",
+      "award_type": "DEFINITIVE CONTRACT",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "BETHESDA, MD",
+      "place_of_performance": "BETHESDA, MD",
+      "work_locations": [
+        "BETHESDA, MD"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_86614327C00001_8600_-NONE-_-NONE-/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_86614327C00001_8600_-NONE-_-NONE-/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Arvin Malkani",
+        "title": "CEO",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/WN6NG8L4CM46/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company_working_in_moco",
+    "recipient_in_moco": true,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-b7b74cf8f5f87847",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-zeylyjq1r287",
+      "canonical_name": "COMCAST GOVERNMENT SERVICES LLC",
+      "legal_name": "COMCAST GOVERNMENT SERVICES LLC",
+      "uei": "ZEYLYJQ1R287",
+      "ultimate_parent": null,
+      "hq_city": "RESTON",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "RESTON",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 16282.9,
+      "amount_display": "$16.3K",
+      "agency": "Consumer Product Safety Commission",
+      "subagency": "Consumer Product Safety Commission",
+      "contract_number": "61320626P0001",
+      "award_id": "61320626P0001",
+      "description": "CABLE INTERNET FOR BUSINESS OPERATIONS FOR MULTIPLE SITES",
+      "naics": "517111",
+      "psc": "DG11",
+      "award_type": "PURCHASE ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "RESTON, VA",
+      "place_of_performance": "BETHESDA, MD",
+      "work_locations": [
+        "BETHESDA, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Advanced Communications",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_61320626P0001_6100_-NONE-_-NONE-/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_61320626P0001_6100_-NONE-_-NONE-/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Lauren Kurtz",
+        "title": "Federal Contract Executive",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/ZEYLYJQ1R287/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-b0851b80d87e20ca",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-nbqcbj6fxbu4",
+      "canonical_name": "THE EMMES COMPANY, LLC",
+      "legal_name": "THE EMMES COMPANY, LLC",
+      "uei": "NBQCBJ6FXBU4",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 0.0,
+      "amount_display": "$0",
+      "agency": "Department of Health and Human Services",
+      "subagency": "National Institutes of Health",
+      "contract_number": "75N95022F00003",
+      "award_id": "75N95022F00003",
+      "description": "OFFICE-BASED METHADONE VS BUPRENORPHINE TO ADDRESS RETENTION IN MEDICATION FOR OPIOID USE DISORDER (MOUD)-A PRAGMATIC HYBRID EFFECTIVENESS/IMPLEMENTATION TRIAL (CTN-013). 09/28/2022 - 09/27/2027. DSC6. 75N95022F00003 (TO3).",
+      "naics": "541715",
+      "psc": "AN11",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "ROCKVILLE, MD",
+      "work_locations": [
+        "ROCKVILLE, MD"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95022F00003_7529_75N95022D00017_7529/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95022F00003_7529_75N95022D00017_7529/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Dominic M Johnson",
+        "title": "VP Contracts",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/NBQCBJ6FXBU4/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company_working_in_moco",
+    "recipient_in_moco": true,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-af51fb78a035c70b",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-cbdljpq9esl7",
+      "canonical_name": "TFC CONSULTING INC.",
+      "legal_name": "TFC CONSULTING INC.",
+      "uei": "CBDLJPQ9ESL7",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 302993.05,
+      "amount_display": "$303K",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "contract_number": "70CMSW26FR0000032",
+      "award_id": "70CMSW26FR0000032",
+      "description": "THIS AWARD PROCURES CUSTOMER SERVICE OPERATIONS TO SUPPORT MAINTENANCE OF THE OFFICE OF FINANCIAL MANAGEMENT CUSTOMER SERVICE PROGRAM SYSTEMS TOOLS.  THIS MODIFICATION ADDS A CLAUSE AND EXTENDS THE PERIOD OF PERFORMANCE.",
+      "naics": "541612",
+      "psc": "R408",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "WASHINGTON, DC",
+      "work_locations": [
+        "WASHINGTON, DC"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Professional Services",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CMSW26FR0000032_7012_47QRCA25DS817_4732/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CMSW26FR0000032_7012_47QRCA25DS817_4732/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Jitanshu Trivedi",
+        "title": null,
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/CBDLJPQ9ESL7/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-a5e60804d342dd29",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
     "company": {
       "company_id": "uei-yztlalwm4uc7",
       "canonical_name": "STERLING COMPUTERS CORPORATION",
@@ -20,14 +1695,14 @@
       "moco_confidence": 0.0
     },
     "award": {
-      "amount": 852690.92,
-      "amount_display": "$852.7K",
+      "amount": 253886.0,
+      "amount_display": "$253.9K",
       "agency": "Department of Health and Human Services",
       "subagency": "Office of the Assistant Secretary for Financial Resources",
-      "contract_number": "7571TE27F80053",
-      "award_id": "7571TE27F80053",
-      "description": "PCA-NLM-10228 THE NATIONAL LIBRARY OF MEDICINE (NLM) REQUIRES THE PURCHASE OF FOUR HPE PROLIANT COMPUTE DL380A GEN12 AI SERVERS TO ESTABLISH DEDICATED PRODUCTION AND DEVELOPMENT ENVIRONMENTS FOR AI-ASSISTED CYBERSECURITY AND MACHINE LEARNING WORKLOAD",
-      "naics": "334111",
+      "contract_number": "7571TE27F80058",
+      "award_id": "7571TE27F80058",
+      "description": "DELL HW CRIBL SERVERS",
+      "naics": "541519",
       "psc": "7B22",
       "award_type": "DELIVERY ORDER",
       "expected_completion": null,
@@ -59,26 +1734,24 @@
       }
     },
     "classification": {
-      "primary": "Cybersecurity",
-      "secondary": [
-        "Artificial Intelligence / Data"
-      ]
+      "primary": "Software / IT",
+      "secondary": []
     },
     "source": {
       "name": "USAspending",
       "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80053_7571_NNG15SC20B_8000/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80058_7571_80TECH26D0054_8000/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
       "primary": true
     },
     "sources": [
       {
         "name": "USAspending",
         "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80053_7571_NNG15SC20B_8000/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80058_7571_80TECH26D0054_8000/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
         "primary": true
       }
     ],
@@ -105,35 +1778,35 @@
     "performance_in_moco": true
   },
   {
-    "id": "moco-f5b2f1df9e74c05e",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
+    "id": "moco-a15315ed76294d8a",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
     "company": {
-      "company_id": "uei-hq6bejmmeyj3",
-      "canonical_name": "ASRC FEDERAL ADVANCED RESEARCH, LLC",
-      "legal_name": "ASRC FEDERAL ADVANCED RESEARCH, LLC",
-      "uei": "HQ6BEJMMEYJ3",
+      "company_id": "uei-csw3h75zw6b8",
+      "canonical_name": "WESTERLY SERVICES JV, LLC",
+      "legal_name": "WESTERLY SERVICES JV, LLC",
+      "uei": "CSW3H75ZW6B8",
       "ultimate_parent": null,
-      "hq_city": "BELTSVILLE",
+      "hq_city": "GAITHERSBURG",
       "hq_state": "MD",
       "hq_county": "Montgomery County",
       "hq_verified": false,
       "hq_status": "local_entity",
       "hq_confidence": 0.95,
-      "moco_city": "BELTSVILLE",
+      "moco_city": "GAITHERSBURG",
       "moco_basis": "federal_recipient_address",
       "moco_confidence": 0.95
     },
     "award": {
-      "amount": 360000.0,
-      "amount_display": "$360K",
-      "agency": "Department of Transportation",
-      "subagency": "Federal Aviation Administration",
-      "contract_number": "6973GH26F00446",
-      "award_id": "6973GH26F00446",
-      "description": "SECOND LEVEL ENGINEERING SUPPORT SERVICES FOR AJW-1431",
-      "naics": "541330",
-      "psc": "J017",
+      "amount": 0.0,
+      "amount_display": "$0",
+      "agency": "Department of Veterans Affairs",
+      "subagency": "Department of Veterans Affairs",
+      "contract_number": "36C24526N0394",
+      "award_id": "36C24526N0394",
+      "description": "PROJECT#688-CSI-011 RO DIALYSIS BL100 NO COST TIME EXTENSION.",
+      "naics": "236220",
+      "psc": "Z1DA",
       "award_type": "DELIVERY ORDER",
       "expected_completion": null,
       "expected_completion_date": null,
@@ -151,10 +1824,10 @@
       "raw_description": null
     },
     "location": {
-      "recipient_location": "BELTSVILLE, MD",
-      "place_of_performance": "OKLAHOMA CITY, OK",
+      "recipient_location": "GAITHERSBURG, MD",
+      "place_of_performance": "WASHINGTON, DC",
       "work_locations": [
-        "OKLAHOMA CITY, OK"
+        "WASHINGTON, DC"
       ],
       "recipient_moco_evidence": {
         "basis": "federal_recipient_address",
@@ -170,18 +1843,18 @@
     "source": {
       "name": "USAspending",
       "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00446_6920_6973GH26D00022_6920/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C24526N0394_3600_36C24525D0045_3600/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
       "primary": true
     },
     "sources": [
       {
         "name": "USAspending",
         "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00446_6920_6973GH26D00022_6920/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C24526N0394_3600_36C24525D0045_3600/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
         "primary": true
       }
     ],
@@ -190,17 +1863,7 @@
       "registry_company_id": null
     },
     "contacts": {
-      "company": {
-        "name": "Monica Rust",
-        "title": "Director of Contracts",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/HQ6BEJMMEYJ3/coreData?status=Active",
-        "verified_date": null
-      },
+      "company": null,
       "federal": null
     },
     "market_relationship": "moco_company",
@@ -208,9 +1871,112 @@
     "performance_in_moco": false
   },
   {
-    "id": "moco-eaeead9405ccab2d",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
+    "id": "moco-9cf5d9431a1ad615",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-jsg6j5lmzxt3",
+      "canonical_name": "WEEMS DESIGN STUDIO, INC.",
+      "legal_name": "WEEMS DESIGN STUDIO, INC.",
+      "uei": "JSG6J5LMZXT3",
+      "ultimate_parent": null,
+      "hq_city": "DECATUR",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "DECATUR",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 121077.0,
+      "amount_display": "$121.1K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "National Institutes of Health",
+      "contract_number": "75N91026F00005",
+      "award_id": "75N91026F00005",
+      "description": "LABORATORY ASSISTANT 15",
+      "naics": "541511",
+      "psc": "R499",
+      "award_type": "BPA CALL",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "DECATUR, GA",
+      "place_of_performance": "BETHESDA, MD",
+      "work_locations": [
+        "BETHESDA, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N91026F00005_7529_75N91022A00005_7529/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N91026F00005_7529_75N91022A00005_7529/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "CHARLES E WEEMS III",
+        "title": "President",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/JSG6J5LMZXT3/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-97c100b9d1fb2256",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
     "company": {
       "company_id": "uei-jeandjtz8hj3",
       "canonical_name": "FCN, INC.",
@@ -228,15 +1994,15 @@
       "moco_confidence": 0.95
     },
     "award": {
-      "amount": 8188.0,
-      "amount_display": "$8.2K",
-      "agency": "Department of the Treasury",
-      "subagency": "Internal Revenue Service",
-      "contract_number": "2032H524F00653",
-      "award_id": "2032H524F00653",
-      "description": "F5 NETWORK MODERNIZATION; FAR 52.217-8 OPTION TO EXTEND SERVICES MODIFICATION. PERIOD OF PERFORMANCE 11/20/2026-05/04/2027",
+      "amount": 8000.0,
+      "amount_display": "$8K",
+      "agency": "Department of Commerce",
+      "subagency": "National Oceanic and Atmospheric Administration",
+      "contract_number": "1333MF27F0003",
+      "award_id": "1333MF27F0003",
+      "description": "SONARQUBE DEVELOPER EDITION LICENSE FOR ONE YEAR POP:  12/30/2026 - 12/29/2027",
       "naics": "541519",
-      "psc": "7G21",
+      "psc": "DA10",
       "award_type": "DELIVERY ORDER",
       "expected_completion": null,
       "expected_completion_date": null,
@@ -255,9 +2021,116 @@
     },
     "location": {
       "recipient_location": "ROCKVILLE, MD",
-      "place_of_performance": "NEW CARROLLTON, MD",
+      "place_of_performance": "ROCKVILLE, MD",
       "work_locations": [
-        "NEW CARROLLTON, MD"
+        "ROCKVILLE, MD"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_1333MF27F0003_1330_NNG15SC71B_8000/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_1333MF27F0003_1330_NNG15SC71B_8000/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Chris Gartin",
+        "title": "Operations Manager",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/JEANDJTZ8HJ3/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company_working_in_moco",
+    "recipient_in_moco": true,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-8c9b6a88453e3c03",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
+    "company": {
+      "company_id": "uei-jeandjtz8hj3",
+      "canonical_name": "FCN, INC.",
+      "legal_name": "FCN, INC.",
+      "uei": "JEANDJTZ8HJ3",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 0.0,
+      "amount_display": "$0",
+      "agency": "Court Services and Offender Supervision Agency",
+      "subagency": "Court Services and Offender Supervision Agency",
+      "contract_number": "9594CS26F0042",
+      "award_id": "9594CS26F0042",
+      "description": "32\" 4K UHD MONITORS",
+      "naics": "541519",
+      "psc": "7E20",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "WASHINGTON, DC",
+      "work_locations": [
+        "WASHINGTON, DC"
       ],
       "recipient_moco_evidence": {
         "basis": "federal_recipient_address",
@@ -273,18 +2146,18 @@
     "source": {
       "name": "USAspending",
       "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_2032H524F00653_2050_NNG15SC71B_8000/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_9594CS26F0042_9594_NNG15SC71B_8000/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
       "primary": true
     },
     "sources": [
       {
         "name": "USAspending",
         "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_2032H524F00653_2050_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_9594CS26F0042_9594_NNG15SC71B_8000/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
         "primary": true
       }
     ],
@@ -311,214 +2184,14 @@
     "performance_in_moco": false
   },
   {
-    "id": "moco-e7c330b8ce970680",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
+    "id": "moco-826b9bf180459192",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
     "company": {
-      "company_id": "uei-hwllrlqh4w24",
-      "canonical_name": "PTG-WEBFIRST LLC",
-      "legal_name": "PTG-WEBFIRST LLC",
-      "uei": "HWLLRLQH4W24",
-      "ultimate_parent": null,
-      "hq_city": "GERMANTOWN",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "GERMANTOWN",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": -8.03,
-      "amount_display": "$-8",
-      "agency": "Department of Labor",
-      "subagency": "Office of the Assistant Secretary for Administration and Management",
-      "contract_number": "1605TA23F00061",
-      "award_id": "1605TA23F00061",
-      "description": "EMPLOYEE BENEFITS SECURITY ADMINISTRATION (EBSA) RETIREMENT LOST AND FOUND DATABASE.",
-      "naics": "541512",
-      "psc": "DA01",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "GERMANTOWN, MD",
-      "place_of_performance": "WASHINGTON, DC",
-      "work_locations": [
-        "WASHINGTON, DC"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": null
-    },
-    "classification": {
-      "primary": "Software / IT",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_1605TA23F00061_1605_47QTCB22D0599_4732/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_1605TA23F00061_1605_47QTCB22D0599_4732/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": null,
-      "federal": null
-    },
-    "market_relationship": "moco_company",
-    "recipient_in_moco": true,
-    "performance_in_moco": false
-  },
-  {
-    "id": "moco-cda17b8a37f03a67",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-xpv8pbj1l5g6",
-      "canonical_name": "THE EVENT PLANNING GROUP LLC",
-      "legal_name": "THE EVENT PLANNING GROUP LLC",
-      "uei": "XPV8PBJ1L5G6",
-      "ultimate_parent": null,
-      "hq_city": "SILVER SPRING",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "SILVER SPRING",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": 21414.74,
-      "amount_display": "$21.4K",
-      "agency": "Department of Health and Human Services",
-      "subagency": "National Institutes of Health",
-      "contract_number": "75N92025F00030",
-      "award_id": "75N92025F00030",
-      "description": "[25-002763] THE OSD REQUIRES A NEW BASE + 4 CONTRACT FOR VENDOR SUPPORT SERVICES IN ORDER TO PLAN AND ORGANIZE HYBRID BSC MEETINGS FOR 2025-2029. [26-001322] THIS MOD IS TO EXERCISE OY2 ON PO 75N92025F00030 AND DECREASE THE PRICING FOR OY2 AS MEETING",
-      "naics": "561920",
-      "psc": "R499",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "SILVER SPRING, MD",
-      "place_of_performance": "BETHESDA, MD",
-      "work_locations": [
-        "BETHESDA, MD"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Professional Services",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N92025F00030_7529_GS07F438AA_4730/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N92025F00030_7529_GS07F438AA_4730/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Jennifer Collins",
-        "title": null,
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/XPV8PBJ1L5G6/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company_working_in_moco",
-    "recipient_in_moco": true,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-c9a518fda7861724",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-z5llhnexm9l8",
-      "canonical_name": "CARTRIDGE TECHNOLOGIES, LLC",
-      "legal_name": "CARTRIDGE TECHNOLOGIES, LLC",
-      "uei": "Z5LLHNEXM9L8",
+      "company_id": "uei-jeandjtz8hj3",
+      "canonical_name": "FCN, INC.",
+      "legal_name": "FCN, INC.",
+      "uei": "JEANDJTZ8HJ3",
       "ultimate_parent": null,
       "hq_city": "ROCKVILLE",
       "hq_state": "MD",
@@ -531,116 +2204,13 @@
       "moco_confidence": 0.95
     },
     "award": {
-      "amount": 0.0,
-      "amount_display": "$0",
+      "amount": 66330.1,
+      "amount_display": "$66.3K",
       "agency": "Department of Commerce",
-      "subagency": "Office of the Secretary",
-      "contract_number": "1331L526F13210023",
-      "award_id": "1331L526F13210023",
-      "description": "XEROX EQUIPMENT",
-      "naics": "541519",
-      "psc": "7E20",
-      "award_type": "BPA CALL",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "ROCKVILLE, MD",
-      "place_of_performance": "WASHINGTON, DC",
-      "work_locations": [
-        "WASHINGTON, DC"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": null
-    },
-    "classification": {
-      "primary": "Software / IT",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13210023_1301_1331L521A13ES0013_1301/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13210023_1301_1331L521A13ES0013_1301/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Colin Murphy",
-        "title": "CEO",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/Z5LLHNEXM9L8/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company",
-    "recipient_in_moco": true,
-    "performance_in_moco": false
-  },
-  {
-    "id": "moco-b938d89c6b8356b1",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-f4m9nb1hd785",
-      "canonical_name": "COLOSSAL CONTRACTING LLC",
-      "legal_name": "COLOSSAL CONTRACTING LLC",
-      "uei": "F4M9NB1HD785",
-      "ultimate_parent": null,
-      "hq_city": "ANNAPOLIS",
-      "hq_state": null,
-      "hq_county": null,
-      "hq_verified": false,
-      "hq_status": "not_moco",
-      "hq_confidence": 0.0,
-      "moco_city": "ANNAPOLIS",
-      "moco_basis": null,
-      "moco_confidence": 0.0
-    },
-    "award": {
-      "amount": 22400.0,
-      "amount_display": "$22.4K",
-      "agency": "Department of Health and Human Services",
-      "subagency": "Office of the Assistant Secretary for Financial Resources",
-      "contract_number": "75H70424F80002",
-      "award_id": "75H70424F80002",
-      "description": "EXERCISE OPTION YEAR 3 -CLOUDFLARE ENTERPRISE LICENSES",
+      "subagency": "U.S. Patent and Trademark Office",
+      "contract_number": "1333BJ27F00282009",
+      "award_id": "1333BJ27F00282009",
+      "description": "AUTODESK AUTOCAD",
       "naics": "541519",
       "psc": "7A21",
       "award_type": "DELIVERY ORDER",
@@ -660,12 +2230,16 @@
       "raw_description": null
     },
     "location": {
-      "recipient_location": "ANNAPOLIS, MD",
+      "recipient_location": "ROCKVILLE, MD",
       "place_of_performance": "ROCKVILLE, MD",
       "work_locations": [
         "ROCKVILLE, MD"
       ],
-      "recipient_moco_evidence": null,
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
       "performance_moco_evidence": {
         "basis": "federal_place_of_performance",
         "confidence": 0.95,
@@ -679,73 +2253,73 @@
     "source": {
       "name": "USAspending",
       "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H70424F80002_7527_NNG15SD72B_8000/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_1333BJ27F00282009_1344_NNG15SC71B_8000/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
       "primary": true
     },
     "sources": [
       {
         "name": "USAspending",
         "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H70424F80002_7527_NNG15SD72B_8000/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_1333BJ27F00282009_1344_NNG15SC71B_8000/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
         "primary": true
       }
     ],
     "match": {
-      "method": null,
+      "method": "federal_recipient_address",
       "registry_company_id": null
     },
     "contacts": {
       "company": {
-        "name": "Daniel D Via",
-        "title": "VP of Federal Programs",
+        "name": "Chris Gartin",
+        "title": "Operations Manager",
         "email": null,
         "phone": null,
         "contact_type": "governmentbusinesspoc",
         "contact_quality": "medium",
         "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/F4M9NB1HD785/coreData?status=Active",
+        "source_url": "https://sam.gov/entity/JEANDJTZ8HJ3/coreData?status=Active",
         "verified_date": null
       },
       "federal": null
     },
-    "market_relationship": "outside_company_working_in_moco",
-    "recipient_in_moco": false,
+    "market_relationship": "moco_company_working_in_moco",
+    "recipient_in_moco": true,
     "performance_in_moco": true
   },
   {
-    "id": "moco-b67206e0d1dbeef2",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
+    "id": "moco-7f17ec204eec90f0",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
     "company": {
-      "company_id": "uei-dzk7bkzmhdh1",
-      "canonical_name": "AMERITEL COMMUNICATIONS CORPORATION",
-      "legal_name": "AMERITEL COMMUNICATIONS CORPORATION",
-      "uei": "DZK7BKZMHDH1",
+      "company_id": "uei-cemrrpe298m7",
+      "canonical_name": "PROFESSIONAL LOGISTICS SERVICES INC.",
+      "legal_name": "PROFESSIONAL LOGISTICS SERVICES INC.",
+      "uei": "CEMRRPE298M7",
       "ultimate_parent": null,
-      "hq_city": "ROCKVILLE",
+      "hq_city": "POTOMAC",
       "hq_state": "MD",
       "hq_county": "Montgomery County",
       "hq_verified": false,
       "hq_status": "local_entity",
       "hq_confidence": 0.95,
-      "moco_city": "ROCKVILLE",
+      "moco_city": "POTOMAC",
       "moco_basis": "federal_recipient_address",
       "moco_confidence": 0.95
     },
     "award": {
-      "amount": 12684.24,
-      "amount_display": "$12.7K",
-      "agency": "Department of Agriculture",
-      "subagency": "Forest Service",
-      "contract_number": "1282A726F0018",
-      "award_id": "1282A726F0018",
-      "description": "P00001 MODIFICATION TO ADJUST THE PERIOD OF PERFORMANCE, START DATE WAS DELAYED FOR OPERATIONAL COPIER LEASE, CURLEW JOB CORPS CENTER; AWARD",
-      "naics": "333316",
-      "psc": "W074",
+      "amount": 323814.4,
+      "amount_display": "$323.8K",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Secret Service",
+      "contract_number": "70US0927F1DHS2695",
+      "award_id": "70US0927F1DHS2695",
+      "description": "THIS IS A FIRM FIXED PRICE EMERGENCY ORDER OFF OF DHS CONTRACT 70RDA125D00000005 FOR G20 EMERGENCY FUEL MANAGEMENT SERVICES. ALL CLAUSES FLOW DOWN FROM THE IDIQ.  THE PERIOD OF PERFORMANCE IS DECEMBER 13,2026- DECEMBER 16, 2026.",
+      "naics": "424720",
+      "psc": "9140",
       "award_type": "DELIVERY ORDER",
       "expected_completion": null,
       "expected_completion_date": null,
@@ -763,10 +2337,10 @@
       "raw_description": null
     },
     "location": {
-      "recipient_location": "ROCKVILLE, MD",
-      "place_of_performance": "CURLEW, WA",
+      "recipient_location": "POTOMAC, MD",
+      "place_of_performance": "PALM BEACH, FL",
       "work_locations": [
-        "CURLEW, WA"
+        "PALM BEACH, FL"
       ],
       "recipient_moco_evidence": {
         "basis": "federal_recipient_address",
@@ -782,18 +2356,18 @@
     "source": {
       "name": "USAspending",
       "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_1282A726F0018_12C2_GS03F102CA_4732/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_70US0927F1DHS2695_7009_70RDA125D00000005_7001/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
       "primary": true
     },
     "sources": [
       {
         "name": "USAspending",
         "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_1282A726F0018_12C2_GS03F102CA_4732/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_70US0927F1DHS2695_7009_70RDA125D00000005_7001/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
         "primary": true
       }
     ],
@@ -803,430 +2377,14 @@
     },
     "contacts": {
       "company": {
-        "name": "HENRY L JALETTE",
-        "title": "VP",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/DZK7BKZMHDH1/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company",
-    "recipient_in_moco": true,
-    "performance_in_moco": false
-  },
-  {
-    "id": "moco-b63e74624e990870",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-m46uyyhvh4b1",
-      "canonical_name": "AFFIGENT, LLC",
-      "legal_name": "AFFIGENT, LLC",
-      "uei": "M46UYYHVH4B1",
-      "ultimate_parent": null,
-      "hq_city": "HERNDON",
-      "hq_state": null,
-      "hq_county": null,
-      "hq_verified": false,
-      "hq_status": "not_moco",
-      "hq_confidence": 0.0,
-      "moco_city": "HERNDON",
-      "moco_basis": null,
-      "moco_confidence": 0.0
-    },
-    "award": {
-      "amount": 0.0,
-      "amount_display": "$0",
-      "agency": "Department of Health and Human Services",
-      "subagency": "Office of the Assistant Secretary for Administration",
-      "contract_number": "75P00120F80042",
-      "award_id": "75P00120F80042",
-      "description": "FY27 UDO INITIATIVE",
-      "naics": "541519",
-      "psc": "7030",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "HERNDON, VA",
-      "place_of_performance": "BETHESDA, MD",
-      "work_locations": [
-        "BETHESDA, MD"
-      ],
-      "recipient_moco_evidence": null,
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Software / IT",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75P00120F80042_7570_NNG15SC59B_8000/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75P00120F80042_7570_NNG15SC59B_8000/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": null,
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Gregory Petersen",
-        "title": "Sr. Director, Contracts",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/M46UYYHVH4B1/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "outside_company_working_in_moco",
-    "recipient_in_moco": false,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-abbbc9de3647fea7",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-vzngta4hm7l9",
-      "canonical_name": "AMERICAN SOCIETY OF HEALTH-SYSTEM PHARMACISTS INC",
-      "legal_name": "AMERICAN SOCIETY OF HEALTH-SYSTEM PHARMACISTS INC",
-      "uei": "VZNGTA4HM7L9",
-      "ultimate_parent": null,
-      "hq_city": "BETHESDA",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "BETHESDA",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": 7650.0,
-      "amount_display": "$7.7K",
-      "agency": "Department of Health and Human Services",
-      "subagency": "Indian Health Service",
-      "contract_number": "75H71223P00012",
-      "award_id": "75H71223P00012",
-      "description": "EXERCISE OY4 (1/1/2027 - 12/31/2027) - PIMC PHARMACIST ACCREDITATION ANNUAL FEE",
-      "naics": "541990",
-      "psc": "R420",
-      "award_type": "PURCHASE ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "BETHESDA, MD",
-      "place_of_performance": "PHOENIX, AZ",
-      "work_locations": [
-        "PHOENIX, AZ"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": null
-    },
-    "classification": {
-      "primary": "Professional Services",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H71223P00012_7527_-NONE-_-NONE-/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H71223P00012_7527_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Emily Wilkes",
-        "title": null,
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/VZNGTA4HM7L9/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company",
-    "recipient_in_moco": true,
-    "performance_in_moco": false
-  },
-  {
-    "id": "moco-a887aaf0dddf3a62",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-x8pmjyzlv6t9",
-      "canonical_name": "LYNNE CARBONE & ASSOCIATES INC",
-      "legal_name": "LYNNE CARBONE & ASSOCIATES INC",
-      "uei": "X8PMJYZLV6T9",
-      "ultimate_parent": null,
-      "hq_city": "BETHESDA",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "BETHESDA",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": -3934.58,
-      "amount_display": "$-3.9K",
-      "agency": "Department of Commerce",
-      "subagency": "National Oceanic and Atmospheric Administration",
-      "contract_number": "1305M224F0050",
-      "award_id": "1305M224F0050",
-      "description": "MODIFY CONTRACT LINE ITEM NUMBER (CLIN) 0001 OMAO STRATEGIC PLANNING ASSISTANCE AND OMAO MANAGEMENT CONSULTATION ADDITIONAL HOURS",
-      "naics": "541611",
-      "psc": "R799",
-      "award_type": "BPA CALL",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "BETHESDA, MD",
-      "place_of_performance": "SILVER SPRING, MD",
-      "work_locations": [
-        "SILVER SPRING, MD"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Professional Services",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M224F0050_1330_1305M419ANCNL0007_1330/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M224F0050_1330_1305M419ANCNL0007_1330/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "LYNNE Carbone",
+        "name": "Sean P Carroll",
         "title": "President",
         "email": null,
         "phone": null,
         "contact_type": "governmentbusinesspoc",
         "contact_quality": "medium",
         "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/X8PMJYZLV6T9/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company_working_in_moco",
-    "recipient_in_moco": true,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-a6d0c1cf31bc4169",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-nfc7m74wv6d5",
-      "canonical_name": "BANKERS BUSINESS MANAGEMENT SERVICES, INC.",
-      "legal_name": "BANKERS BUSINESS MANAGEMENT SERVICES, INC.",
-      "uei": "NFC7M74WV6D5",
-      "ultimate_parent": null,
-      "hq_city": "SILVER SPRING",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "SILVER SPRING",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": 143277.24,
-      "amount_display": "$143.3K",
-      "agency": "Department of Agriculture",
-      "subagency": "Agricultural Research Service",
-      "contract_number": "12305B24F0022",
-      "award_id": "12305B24F0022",
-      "description": "BARC MAIL PROCESSING SERVICES",
-      "naics": "561499",
-      "psc": "R604",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "SILVER SPRING, MD",
-      "place_of_performance": "BELTSVILLE, MD",
-      "work_locations": [
-        "BELTSVILLE, MD"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": null
-    },
-    "classification": {
-      "primary": "Other",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_12305B24F0022_12H2_47QSMA23D08NW_4732/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_12305B24F0022_12H2_47QSMA23D08NW_4732/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Bezuayehu Arragaw",
-        "title": null,
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/NFC7M74WV6D5/coreData?status=Active",
+        "source_url": "https://sam.gov/entity/CEMRRPE298M7/coreData?status=Active",
         "verified_date": null
       },
       "federal": null
@@ -1236,36 +2394,36 @@
     "performance_in_moco": false
   },
   {
-    "id": "moco-99be1fd6eeb99e39",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
+    "id": "moco-7b3da8d9b3f5cf24",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
     "company": {
-      "company_id": "uei-nbvyycy9atk5",
-      "canonical_name": "CONTEMPORARIES, INC.",
-      "legal_name": "CONTEMPORARIES, INC.",
-      "uei": "NBVYYCY9ATK5",
+      "company_id": "uei-udh2ydnvyjb7",
+      "canonical_name": "SIMMONS-JOHNSON CONSULTING, LLC",
+      "legal_name": "SIMMONS-JOHNSON CONSULTING, LLC",
+      "uei": "UDH2YDNVYJB7",
       "ultimate_parent": null,
-      "hq_city": "COLUMBIA",
+      "hq_city": "RICHMOND",
       "hq_state": null,
       "hq_county": null,
       "hq_verified": false,
       "hq_status": "not_moco",
       "hq_confidence": 0.0,
-      "moco_city": "COLUMBIA",
+      "moco_city": "RICHMOND",
       "moco_basis": null,
       "moco_confidence": 0.0
     },
     "award": {
-      "amount": 147782.4,
-      "amount_display": "$147.8K",
-      "agency": "Department of Health and Human Services",
-      "subagency": "Office of the Assistant Secretary for Financial Resources",
-      "contract_number": "7571PS27F68010",
-      "award_id": "7571PS27F68010",
-      "description": "CAPTSS NIAMS - PROGRAM SUPPORT SPECIALIST 12.5.2026-12.4.2027",
-      "naics": "561320",
-      "psc": "R499",
-      "award_type": "BPA CALL",
+      "amount": -768138.68,
+      "amount_display": "$-768.1K",
+      "agency": "Department of Housing and Urban Development",
+      "subagency": "Department of Housing and Urban Development",
+      "contract_number": "86615722C00014",
+      "award_id": "86615722C00014",
+      "description": "MULTIFAMILY CLAIMS EXAMINATION SUPPORT SERVICES",
+      "naics": "541211",
+      "psc": "R703",
+      "award_type": "DEFINITIVE CONTRACT",
       "expected_completion": null,
       "expected_completion_date": null,
       "award_date": null,
@@ -1282,942 +2440,7 @@
       "raw_description": null
     },
     "location": {
-      "recipient_location": "COLUMBIA, MD",
-      "place_of_performance": "BETHESDA, MD",
-      "work_locations": [
-        "BETHESDA, MD"
-      ],
-      "recipient_moco_evidence": null,
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Professional Services",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571PS27F68010_7571_75N94024A00001_7529/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571PS27F68010_7571_75N94024A00001_7529/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": null,
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Kate Tolley",
-        "title": null,
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/NBVYYCY9ATK5/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "outside_company_working_in_moco",
-    "recipient_in_moco": false,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-98245d7640e7723a",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-y3fcqr7fw2e1",
-      "canonical_name": "KELLY SERVICES, INC.",
-      "legal_name": "KELLY SERVICES, INC.",
-      "uei": "Y3FCQR7FW2E1",
-      "ultimate_parent": null,
-      "hq_city": "TROY",
-      "hq_state": null,
-      "hq_county": null,
-      "hq_verified": false,
-      "hq_status": "not_moco",
-      "hq_confidence": 0.0,
-      "moco_city": "TROY",
-      "moco_basis": null,
-      "moco_confidence": 0.0
-    },
-    "award": {
-      "amount": 176215.2,
-      "amount_display": "$176.2K",
-      "agency": "Department of Health and Human Services",
-      "subagency": "National Institutes of Health",
-      "contract_number": "75N98027F00018",
-      "award_id": "75N98027F00018",
-      "description": "SOAR TO# 827 (NIAID-267533)",
-      "naics": "541690",
-      "psc": "R499",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "TROY, MI",
-      "place_of_performance": "BETHESDA, MD",
-      "work_locations": [
-        "BETHESDA, MD"
-      ],
-      "recipient_moco_evidence": null,
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Professional Services",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00018_7529_75N95021D00012_7529/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00018_7529_75N95021D00012_7529/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": null,
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Sarah Porter",
-        "title": "Vice President",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/Y3FCQR7FW2E1/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "outside_company_working_in_moco",
-    "recipient_in_moco": false,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-8c6688e43514cdbf",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-dt8kjhzxvjh5",
-      "canonical_name": "CARAHSOFT TECHNOLOGY CORP",
-      "legal_name": "CARAHSOFT TECHNOLOGY CORP",
-      "uei": "DT8KJHZXVJH5",
-      "ultimate_parent": null,
-      "hq_city": "RESTON",
-      "hq_state": null,
-      "hq_county": null,
-      "hq_verified": false,
-      "hq_status": "not_moco",
-      "hq_confidence": 0.0,
-      "moco_city": "RESTON",
-      "moco_basis": null,
-      "moco_confidence": 0.0
-    },
-    "award": {
-      "amount": 9269591.42,
-      "amount_display": "$9.3M",
-      "agency": "Department of Health and Human Services",
-      "subagency": "Office of the Assistant Secretary for Financial Resources",
-      "contract_number": "7571TE27F80060",
-      "award_id": "7571TE27F80060",
-      "description": "THE ALL OF US RESEARCH PROGRAM, UNDER NIH REQUEST ID PCA-OD-10535, REQUIRES ACCESS TO A SECURE CLOUD-BASED CUSTOMER RELATIONSHIP MANAGEMENT PLATFORM AND RELATED SOFTWARE TO SUPPORT PARTICIPANT SERVICES, COMMUNICATION, AND DAY-TO-DAY PROGRAM OPERATION",
-      "naics": "511210",
-      "psc": "7A21",
-      "award_type": "BPA CALL",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "RESTON, VA",
-      "place_of_performance": "BETHESDA, MD",
-      "work_locations": [
-        "BETHESDA, MD"
-      ],
-      "recipient_moco_evidence": null,
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Software / IT",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80060_7571_47QTCA24A0002_4732/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80060_7571_47QTCA24A0002_4732/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": null,
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "CRAIG ABOD",
-        "title": null,
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/DT8KJHZXVJH5/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "outside_company_working_in_moco",
-    "recipient_in_moco": false,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-87b8cd88af0f0c63",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "abt-global",
-      "canonical_name": "Abt Global",
-      "legal_name": "Abt Global LLC",
-      "uei": "C9S1NLQ67626",
-      "ultimate_parent": null,
-      "hq_city": "Rockville",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": true,
-      "hq_status": "strong",
-      "hq_confidence": 0.95,
-      "moco_city": "Rockville",
-      "moco_basis": "verified_hq",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": 1357256.13,
-      "amount_display": "$1.4M",
-      "agency": "Department of Labor",
-      "subagency": "Office of the Assistant Secretary for Administration and Management",
-      "contract_number": "1605C227F00005",
-      "award_id": "1605C227F00005",
-      "description": "CLEARINGHOUSE FOR LABOR EVALUATION AND RESEARCH (CLEAR) PROJECT",
-      "naics": "541611",
-      "psc": "R405",
-      "award_type": "BPA CALL",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "ROCKVILLE, MD",
-      "place_of_performance": "ROCKVILLE, MD",
-      "work_locations": [
-        "ROCKVILLE, MD"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Professional Services",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_1605C227F00005_1605_1605C227A0002_1605/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_1605C227F00005_1605_1605C227A0002_1605/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "uei",
-      "registry_company_id": "abt-global"
-    },
-    "contacts": {
-      "company": {
-        "name": "Toni Sandoval",
-        "title": null,
-        "email": "Toni.Sandoval@abtglobal.com",
-        "phone": "(301) 347-5682",
-        "contact_type": "federal_contracting",
-        "contact_quality": "high",
-        "source_name": "GSA eLibrary",
-        "source_url": "https://www.gsaelibrary.gsa.gov/ElibMain/contractorInfo.do?contractNumber=GS-35F-486CA&contractorName=ABT+GLOBAL+LLC&executeQuery=YES",
-        "verified_date": "2026-10-08"
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company_working_in_moco",
-    "recipient_in_moco": true,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-789072f94aab84ac",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-y3fcqr7fw2e1",
-      "canonical_name": "KELLY SERVICES, INC.",
-      "legal_name": "KELLY SERVICES, INC.",
-      "uei": "Y3FCQR7FW2E1",
-      "ultimate_parent": null,
-      "hq_city": "TROY",
-      "hq_state": null,
-      "hq_county": null,
-      "hq_verified": false,
-      "hq_status": "not_moco",
-      "hq_confidence": 0.0,
-      "moco_city": "TROY",
-      "moco_basis": null,
-      "moco_confidence": 0.0
-    },
-    "award": {
-      "amount": 106291.5,
-      "amount_display": "$106.3K",
-      "agency": "Department of Health and Human Services",
-      "subagency": "National Institutes of Health",
-      "contract_number": "75N98027F00017",
-      "award_id": "75N98027F00017",
-      "description": "SOAR TO# 827 (NIAAA-267541)",
-      "naics": "541690",
-      "psc": "R499",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "TROY, MI",
-      "place_of_performance": "BETHESDA, MD",
-      "work_locations": [
-        "BETHESDA, MD"
-      ],
-      "recipient_moco_evidence": null,
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Professional Services",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00017_7529_75N95021D00012_7529/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00017_7529_75N95021D00012_7529/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": null,
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Sarah Porter",
-        "title": "Vice President",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/Y3FCQR7FW2E1/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "outside_company_working_in_moco",
-    "recipient_in_moco": false,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-75d5c744f0a11251",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-cn4kskx2uqy5",
-      "canonical_name": "COUNTERTRADE PRODUCTS, INC.",
-      "legal_name": "COUNTERTRADE PRODUCTS, INC.",
-      "uei": "CN4KSKX2UQY5",
-      "ultimate_parent": null,
-      "hq_city": "ARVADA",
-      "hq_state": null,
-      "hq_county": null,
-      "hq_verified": false,
-      "hq_status": "not_moco",
-      "hq_confidence": 0.0,
-      "moco_city": "ARVADA",
-      "moco_basis": null,
-      "moco_confidence": 0.0
-    },
-    "award": {
-      "amount": 131869.28,
-      "amount_display": "$131.9K",
-      "agency": "Department of Health and Human Services",
-      "subagency": "Office of the Assistant Secretary for Financial Resources",
-      "contract_number": "7571TE27F80052",
-      "award_id": "7571TE27F80052",
-      "description": "NIH NLM INVICTI LICENSE RENEWAL",
-      "naics": "541519",
-      "psc": "7A21",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "ARVADA, CO",
-      "place_of_performance": "BETHESDA, MD",
-      "work_locations": [
-        "BETHESDA, MD"
-      ],
-      "recipient_moco_evidence": null,
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Software / IT",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80052_7571_NNG15SC65B_8000/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80052_7571_NNG15SC65B_8000/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": null,
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Arno Bergstrom",
-        "title": "VP of Sales",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/CN4KSKX2UQY5/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "outside_company_working_in_moco",
-    "recipient_in_moco": false,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-5dafb7dca89665d6",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-hq6bejmmeyj3",
-      "canonical_name": "ASRC FEDERAL ADVANCED RESEARCH, LLC",
-      "legal_name": "ASRC FEDERAL ADVANCED RESEARCH, LLC",
-      "uei": "HQ6BEJMMEYJ3",
-      "ultimate_parent": null,
-      "hq_city": "BELTSVILLE",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "BELTSVILLE",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": 1290000.0,
-      "amount_display": "$1.3M",
-      "agency": "Department of Transportation",
-      "subagency": "Federal Aviation Administration",
-      "contract_number": "6973GH26F00443",
-      "award_id": "6973GH26F00443",
-      "description": "SECOND LEVEL ENGINEERING SUPPORT SERVICES FOR AJW-153",
-      "naics": "541330",
-      "psc": "J017",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "BELTSVILLE, MD",
-      "place_of_performance": "OKLAHOMA CITY, OK",
-      "work_locations": [
-        "OKLAHOMA CITY, OK"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": null
-    },
-    "classification": {
-      "primary": "Other",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00443_6920_6973GH26D00022_6920/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00443_6920_6973GH26D00022_6920/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Monica Rust",
-        "title": "Director of Contracts",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/HQ6BEJMMEYJ3/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company",
-    "recipient_in_moco": true,
-    "performance_in_moco": false
-  },
-  {
-    "id": "moco-5c5e620eade2fda8",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-wkmczlh1kjm4",
-      "canonical_name": "GUIDEHOUSE DIGITAL LLC",
-      "legal_name": "GUIDEHOUSE DIGITAL LLC",
-      "uei": "WKMCZLH1KJM4",
-      "ultimate_parent": null,
-      "hq_city": "MCLEAN",
-      "hq_state": null,
-      "hq_county": null,
-      "hq_verified": false,
-      "hq_status": "not_moco",
-      "hq_confidence": 0.0,
-      "moco_city": "MCLEAN",
-      "moco_basis": null,
-      "moco_confidence": 0.0
-    },
-    "award": {
-      "amount": 117305.76,
-      "amount_display": "$117.3K",
-      "agency": "Department of Health and Human Services",
-      "subagency": "Office of the Assistant Secretary for Financial Resources",
-      "contract_number": "7571PS27F68079",
-      "award_id": "7571PS27F68079",
-      "description": "NIAID DIVISION OF INTRAMURAL RESEARCH NEEDS A SCIENCE WRITER OR HEALTH COMMUNICATIONS MANAGER 4",
-      "naics": "541690",
-      "psc": "R499",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "MCLEAN, VA",
-      "place_of_performance": "ROCKVILLE, MD",
-      "work_locations": [
-        "ROCKVILLE, MD"
-      ],
-      "recipient_moco_evidence": null,
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Advanced Communications",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571PS27F68079_7571_75N95021D00013_7529/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571PS27F68079_7571_75N95021D00013_7529/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": null,
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Chavaughn Stith",
-        "title": "Director",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/WKMCZLH1KJM4/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "outside_company_working_in_moco",
-    "recipient_in_moco": false,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-56d7cb5669e1c3de",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-ppmbfprxnaj9",
-      "canonical_name": "AUGUST SCHELL ENTERPRISES, INC.",
-      "legal_name": "AUGUST SCHELL ENTERPRISES, INC.",
-      "uei": "PPMBFPRXNAJ9",
-      "ultimate_parent": null,
-      "hq_city": "ROCKVILLE",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "ROCKVILLE",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": 118345.8,
-      "amount_display": "$118.3K",
-      "agency": "Department of Homeland Security",
-      "subagency": "U.S. Coast Guard",
-      "contract_number": "70Z0G327FAPP10002",
-      "award_id": "70Z0G327FAPP10002",
-      "description": "SOFTWARE: FY27 SPLUNK ENTERPRISE LICENSE RENEWAL AND MAINTENANCE SUPPORT FOR SAROPS",
-      "naics": "541519",
-      "psc": "7A21",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "ROCKVILLE, MD",
-      "place_of_performance": "ROCKVILLE, MD",
-      "work_locations": [
-        "ROCKVILLE, MD"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Software / IT",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_70Z0G327FAPP10002_7008_NNG15SD80B_8000/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_70Z0G327FAPP10002_7008_NNG15SD80B_8000/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Lauren Hoatson",
-        "title": "VP, Business Operations",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/PPMBFPRXNAJ9/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company_working_in_moco",
-    "recipient_in_moco": true,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-54e795d21fbb8043",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-vpnxm68hmhh3",
-      "canonical_name": "I & L FOM JOINT VENTURE",
-      "legal_name": "I & L FOM JOINT VENTURE",
-      "uei": "VPNXM68HMHH3",
-      "ultimate_parent": null,
-      "hq_city": "GLEN ALLEN",
-      "hq_state": null,
-      "hq_county": null,
-      "hq_verified": false,
-      "hq_status": "not_moco",
-      "hq_confidence": 0.0,
-      "moco_city": "GLEN ALLEN",
-      "moco_basis": null,
-      "moco_confidence": 0.0
-    },
-    "award": {
-      "amount": -4510.0,
-      "amount_display": "$-4.5K",
-      "agency": "General Services Administration",
-      "subagency": "Public Buildings Service",
-      "contract_number": "47PC5427F0035",
-      "award_id": "47PC5427F0035",
-      "description": "MODIFICATION TO DEOBLIGATE FUNDING IN ITS ENTIRETY",
-      "naics": "561210",
-      "psc": "Z1AZ",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "GLEN ALLEN, VA",
+      "recipient_location": "RICHMOND, TX",
       "place_of_performance": "SILVER SPRING, MD",
       "work_locations": [
         "SILVER SPRING, MD"
@@ -2236,18 +2459,18 @@
     "source": {
       "name": "USAspending",
       "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PC5427F0035_4740_47PB0022D0007_4740/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_86615722C00014_8600_-NONE-_-NONE-/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
       "primary": true
     },
     "sources": [
       {
         "name": "USAspending",
         "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PC5427F0035_4740_47PB0022D0007_4740/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_86615722C00014_8600_-NONE-_-NONE-/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
         "primary": true
       }
     ],
@@ -2264,241 +2487,35 @@
     "performance_in_moco": true
   },
   {
-    "id": "moco-342f1b5306ac11d6",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
+    "id": "moco-714293abf40eaba3",
+    "announcement_date": "2026-12-08",
+    "action_date": "2026-12-08",
     "company": {
-      "company_id": "uei-jaqnmk1amjt1",
-      "canonical_name": "BRADLEY TECHNOLOGIES INC",
-      "legal_name": "BRADLEY TECHNOLOGIES INC",
-      "uei": "JAQNMK1AMJT1",
+      "company_id": "uei-mm5zhl8srfy5",
+      "canonical_name": "BECTON, DICKINSON AND COMPANY",
+      "legal_name": "BECTON, DICKINSON AND COMPANY",
+      "uei": "MM5ZHL8SRFY5",
       "ultimate_parent": null,
-      "hq_city": "ROCKVILLE",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
+      "hq_city": "MILPITAS",
+      "hq_state": null,
+      "hq_county": null,
       "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "ROCKVILLE",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "MILPITAS",
+      "moco_basis": null,
+      "moco_confidence": 0.0
     },
     "award": {
-      "amount": 126159.19,
-      "amount_display": "$126.2K",
-      "agency": "Department of Homeland Security",
-      "subagency": "Office of Procurement Operations",
-      "contract_number": "70RFP226FREC00038",
-      "award_id": "70RFP226FREC00038",
-      "description": "PROTECTIVE SECURITY OFFICER SERVICES IN WASHINGTON, D.C.",
-      "naics": "561612",
-      "psc": "S206",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "ROCKVILLE, MD",
-      "place_of_performance": "WASHINGTON, DC",
-      "work_locations": [
-        "WASHINGTON, DC"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": null
-    },
-    "classification": {
-      "primary": "Other",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_70RFP226FREC00038_7001_70RFP222DEC000001_7001/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_70RFP226FREC00038_7001_70RFP222DEC000001_7001/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "ANGELA BRADLEY",
-        "title": null,
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/JAQNMK1AMJT1/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company",
-    "recipient_in_moco": true,
-    "performance_in_moco": false
-  },
-  {
-    "id": "moco-277bf444f16c878c",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-hq6bejmmeyj3",
-      "canonical_name": "ASRC FEDERAL ADVANCED RESEARCH, LLC",
-      "legal_name": "ASRC FEDERAL ADVANCED RESEARCH, LLC",
-      "uei": "HQ6BEJMMEYJ3",
-      "ultimate_parent": null,
-      "hq_city": "BELTSVILLE",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "BELTSVILLE",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": 576359.0,
-      "amount_display": "$576.4K",
-      "agency": "Department of Transportation",
-      "subagency": "Federal Aviation Administration",
-      "contract_number": "6973GH26F00451",
-      "award_id": "6973GH26F00451",
-      "description": "SECOND LEVEL ENGINEERING SUPPORT SERVICES FOR AJW-171",
-      "naics": "541330",
-      "psc": "J017",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "BELTSVILLE, MD",
-      "place_of_performance": "OKLAHOMA CITY, OK",
-      "work_locations": [
-        "OKLAHOMA CITY, OK"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": null
-    },
-    "classification": {
-      "primary": "Other",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00451_6920_6973GH26D00022_6920/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00451_6920_6973GH26D00022_6920/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Monica Rust",
-        "title": "Director of Contracts",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/HQ6BEJMMEYJ3/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company",
-    "recipient_in_moco": true,
-    "performance_in_moco": false
-  },
-  {
-    "id": "moco-2523b0b6803e6292",
-    "announcement_date": "2026-12-07",
-    "action_date": "2026-12-07",
-    "company": {
-      "company_id": "uei-s14ej853u4h4",
-      "canonical_name": "METHOD SCIENTIFIC LLC",
-      "legal_name": "METHOD SCIENTIFIC LLC",
-      "uei": "S14EJ853U4H4",
-      "ultimate_parent": null,
-      "hq_city": "GERMANTOWN",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "GERMANTOWN",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": 20000.0,
-      "amount_display": "$20K",
-      "agency": "Department of Homeland Security",
-      "subagency": "U.S. Secret Service",
-      "contract_number": "70US0927P70093067",
-      "award_id": "70US0927P70093067",
-      "description": "THIS IS A FIRM FIXED PRICE PURCHASE ORDER FOR LABORATORY STERILIZERS REPAIR SERVICES. THE PERIOD OF PERFORMANCE IS DECEMBER 4, 2026-DECEMBER 31, 2026.",
+      "amount": 23911.2,
+      "amount_display": "$23.9K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "National Institutes of Health",
+      "contract_number": "75N98027P00217",
+      "award_id": "75N98027P00217",
+      "description": "NIA: SERVICE: SERVICE AGREEMENT ON THE LABORATORY'S MELODY BRV INSTRUMENT SERIAL# : MP6538850000005 AND 1 WORKSTATION: SEVERABLE",
       "naics": "811210",
-      "psc": "J065",
+      "psc": "J066",
       "award_type": "PURCHASE ORDER",
       "expected_completion": null,
       "expected_completion_date": null,
@@ -2516,17 +2533,17 @@
       "raw_description": null
     },
     "location": {
-      "recipient_location": "GERMANTOWN, MD",
-      "place_of_performance": "WASHINGTON, DC",
+      "recipient_location": "MILPITAS, CA",
+      "place_of_performance": "BETHESDA, MD",
       "work_locations": [
-        "WASHINGTON, DC"
+        "BETHESDA, MD"
       ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
         "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": null
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
     },
     "classification": {
       "primary": "Other",
@@ -2535,31 +2552,41 @@
     "source": {
       "name": "USAspending",
       "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_70US0927P70093067_7009_-NONE-_-NONE-/",
-      "retrieved_at": "2026-12-10T01:32:36Z",
-      "announcement_date": "2026-12-07",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00217_7529_-NONE-_-NONE-/",
+      "retrieved_at": "2026-12-11T04:26:40Z",
+      "announcement_date": "2026-12-08",
       "primary": true
     },
     "sources": [
       {
         "name": "USAspending",
         "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_70US0927P70093067_7009_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-10T01:32:36Z",
-        "announcement_date": "2026-12-07",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00217_7529_-NONE-_-NONE-/",
+        "retrieved_at": "2026-12-11T04:26:40Z",
+        "announcement_date": "2026-12-08",
         "primary": true
       }
     ],
     "match": {
-      "method": "federal_recipient_address",
+      "method": null,
       "registry_company_id": null
     },
     "contacts": {
-      "company": null,
+      "company": {
+        "name": "Dianne Napier",
+        "title": null,
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/MM5ZHL8SRFY5/coreData?status=Active",
+        "verified_date": null
+      },
       "federal": null
     },
-    "market_relationship": "moco_company",
-    "recipient_in_moco": true,
-    "performance_in_moco": false
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
   }
 ]
