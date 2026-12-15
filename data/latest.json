@@ -1,5 +1,324 @@
 [
   {
+    "id": "moco-d4b59ce444669e97",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "bae-systems-inc-rockville",
+      "canonical_name": "BAE Systems Inc.",
+      "legal_name": "BAE Systems Inc.",
+      "uei": null,
+      "ultimate_parent": "BAE Systems plc",
+      "hq_city": "Rockville",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.9,
+      "moco_city": "Rockville",
+      "moco_basis": "verified_local_legal_entity",
+      "moco_confidence": 0.9
+    },
+    "award": {
+      "amount": 21144490,
+      "amount_display": "$21.1M",
+      "agency": "Department of Defense",
+      "subagency": "Army",
+      "contract_number": "W91CRB-27-C-A018",
+      "award_id": null,
+      "description": "NavStrike-M units, Strategic Anti-Jam Beamforming Receiver-M-Code units, with associated integration kits",
+      "naics": null,
+      "psc": null,
+      "award_type": "Contract",
+      "expected_completion": "2027-09-14",
+      "expected_completion_date": "2027-09-14",
+      "award_date": null,
+      "action_type": "Contract",
+      "contract_type": "firm-fixed-price",
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": "Army Contracting Command, Aberdeen Proving Ground, Maryland,",
+      "funding": [],
+      "raw_description": "BAE Systems Information and Electronic Systems Integration Inc., Cedar Rapids, Iowa, was awarded a $21,144,490 firm-fixed-price contract for NavStrike-M units, Strategic Anti-Jam Beamforming Receiver-M-Code units, with associated integration kits"
+    },
+    "location": {
+      "recipient_location": "Cedar Rapids, Iowa",
+      "place_of_performance": "Cedar Rapids, Iowa",
+      "work_locations": [
+        "Cedar Rapids, Iowa"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Defense",
+      "secondary": []
+    },
+    "source": {
+      "name": "War.gov",
+      "source_type": "announcement",
+      "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/",
+      "retrieved_at": "2026-12-15T08:41:40Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "War.gov",
+        "source_type": "announcement",
+        "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/",
+        "retrieved_at": "2026-12-15T08:41:40Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      },
+      {
+        "name": "Pipeworx",
+        "source_type": "retrieval_fallback",
+        "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
+        "retrieved_at": "2026-12-15T08:41:40Z",
+        "announcement_date": "2026-12-14",
+        "primary": false
+      }
+    ],
+    "match": {
+      "method": "alias_prefix",
+      "registry_company_id": "bae-systems-inc-rockville"
+    },
+    "contacts": {
+      "company": null,
+      "federal": null
+    },
+    "retrieval": {
+      "discovery_method": "war_rss",
+      "content_method": "pipeworx_fallback"
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-c662142d06a8feb6",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "lockheed-martin",
+      "canonical_name": "Lockheed Martin",
+      "legal_name": "Lockheed Martin Corporation",
+      "uei": "NMHFLDYJJ4C5",
+      "ultimate_parent": null,
+      "hq_city": "Bethesda",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": true,
+      "hq_status": "verified",
+      "hq_confidence": 1.0,
+      "moco_city": "Bethesda",
+      "moco_basis": "verified_hq",
+      "moco_confidence": 1.0
+    },
+    "award": {
+      "amount": 96645465,
+      "amount_display": "$96.6M",
+      "agency": "Department of Defense",
+      "subagency": "Navy",
+      "contract_number": "N0002423C5123",
+      "award_id": null,
+      "description": "Lockheed Martin Rotary and Mission Systems, Moorestown, New Jersey, is awarded a $96,645,465 cost-plus-incentive-fee modification to a previously awarded contract (N0002423C5123) to exercise options for in-service AEGIS Foreign Military Sales (FMS) combat system baseline sustainment. This contract involves FMS to several countries. Work will be performed in Moorestown, New Jersey, and is expected to be completed by Dec. 31, 2027. FMS (Japan) funds in the amount of $16,849,787 (52%); FMS (Australia) funds in the amount of $7,499,827 (23%); FMS (Korea) funds in the amount of $5,564,077 (17%); and FMS (Norway) funds in the amount of $2,561,345 (8%), will be obligated at the time of award and will not expire at the end of the fiscal year. The Portfolio Acquisition Executive Mission Systems, Washington, D.C., is the contracting activity.",
+      "naics": null,
+      "psc": null,
+      "award_type": "Modification",
+      "expected_completion": "2027-12-31",
+      "expected_completion_date": "2027-12-31",
+      "award_date": null,
+      "action_type": "Modification",
+      "contract_type": "cost-plus-incentive-fee",
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": "Lockheed Martin Rotary and Mission Systems, Moorestown, New Jersey, is awarded a $96,645,465 cost-plus-incentive-fee modification to a previously awarded contract (N0002423C5123) to exercise options for in-service AEGIS Foreign Military Sales (FMS) combat system baseline sustainment. This contract involves FMS to several countries. Work will be performed in Moorestown, New Jersey, and is expected to be completed by Dec. 31, 2027. FMS (Japan) funds in the amount of $16,849,787 (52%); FMS (Australia) funds in the amount of $7,499,827 (23%); FMS (Korea) funds in the amount of $5,564,077 (17%); and FMS (Norway) funds in the amount of $2,561,345 (8%), will be obligated at the time of award and will not expire at the end of the fiscal year. The Portfolio Acquisition Executive Mission Systems, Washington, D.C., is the contracting activity."
+    },
+    "location": {
+      "recipient_location": "Moorestown, New Jersey",
+      "place_of_performance": "Moorestown, New Jersey",
+      "work_locations": [
+        "Moorestown, New Jersey"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Defense",
+      "secondary": []
+    },
+    "source": {
+      "name": "War.gov",
+      "source_type": "announcement",
+      "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/",
+      "retrieved_at": "2026-12-15T08:41:40Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "War.gov",
+        "source_type": "announcement",
+        "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/",
+        "retrieved_at": "2026-12-15T08:41:40Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      },
+      {
+        "name": "Pipeworx",
+        "source_type": "retrieval_fallback",
+        "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
+        "retrieved_at": "2026-12-15T08:41:40Z",
+        "announcement_date": "2026-12-14",
+        "primary": false
+      }
+    ],
+    "match": {
+      "method": "alias_prefix",
+      "registry_company_id": "lockheed-martin"
+    },
+    "contacts": {
+      "company": {
+        "name": "Alliant 2 Federal Contracting",
+        "title": "Federal contract contact",
+        "email": "Alliant2.gr-lm@lmco.com",
+        "phone": "(703) 367-6636",
+        "contact_type": "federal_contracting",
+        "contact_quality": "high",
+        "source_name": "GSA eLibrary",
+        "source_url": "https://www.gsaelibrary.gsa.gov/ElibMain/contractorInfo.do?contractNumber=47QTCK18D0002&contractorName=LOCKHEED+MARTIN+CORPORATION&executeQuery=YES",
+        "verified_date": "2026-10-08"
+      },
+      "federal": null
+    },
+    "retrieval": {
+      "discovery_method": "war_rss",
+      "content_method": "pipeworx_fallback"
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-b1ff5b8d5391d43b",
+    "announcement_date": "2026-12-13",
+    "action_date": "2026-12-13",
+    "company": {
+      "company_id": "uei-wdakbc8na214",
+      "canonical_name": "ABACUS TECHNOLOGY CORPORATION",
+      "legal_name": "ABACUS TECHNOLOGY CORPORATION",
+      "uei": "WDAKBC8NA214",
+      "ultimate_parent": null,
+      "hq_city": "CHEVY CHASE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "CHEVY CHASE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 950000.0,
+      "amount_display": "$950K",
+      "agency": "Department of State",
+      "subagency": "Department of State",
+      "contract_number": "19AQMM25F0025",
+      "award_id": "19AQMM25F0025",
+      "description": "LITIGATION SUPPORT SERVICES ADMINISTRATIVE MODIFICATION IAW EO 14173.",
+      "naics": "541519",
+      "psc": "R408",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "CHEVY CHASE, MD",
+      "place_of_performance": "CHEVY CHASE, MD",
+      "work_locations": [
+        "CHEVY CHASE, MD"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM25F0025_1900_GS35F720GA_4732/",
+      "retrieved_at": "2026-12-15T08:41:40Z",
+      "announcement_date": "2026-12-13",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM25F0025_1900_GS35F720GA_4732/",
+        "retrieved_at": "2026-12-15T08:41:40Z",
+        "announcement_date": "2026-12-13",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "JANE CROSS",
+        "title": "Contracts Manager",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/WDAKBC8NA214/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company_working_in_moco",
+    "recipient_in_moco": true,
+    "performance_in_moco": true
+  },
+  {
     "id": "moco-f9816c9ce6632630",
     "announcement_date": "2026-12-11",
     "action_date": "2026-12-11",
@@ -75,7 +394,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00020_7529_75N95021D00012_7529/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -178,7 +497,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00019_7529_75N95021D00012_7529/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -281,7 +600,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_89233121FNA400380_8900_GS00F0004T_4730/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -384,7 +703,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_89603026F0010_8960_47QSMS24D0010_4732/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -487,7 +806,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00437_6920_6973GH26D00022_6920/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -590,7 +909,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C24824N1039_3600_36C24824D0030_3600/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -683,7 +1002,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_29FTC127F0005_2900_80TECH26D1414_8000/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -786,7 +1105,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0004_1341_1333ND21DNB770022_1341/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -889,7 +1208,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N96022F00055_7529_GS00F173CA_4732/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -996,7 +1315,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD25FC0000044_7012_70CTD023A00000001_7012/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       },
@@ -1004,7 +1323,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2032H526F00124_2050_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": false
       },
@@ -1012,7 +1331,15 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD25FC0000045_7012_70CTD023A00000001_7012/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
+        "announcement_date": "2026-12-11",
+        "primary": false
+      },
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_2023H226F00084_2050_NNG15SC71B_8000/",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": false
       }
@@ -1115,7 +1442,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2043FY27F00017_2050_47QSWA18D008F_4732/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1222,7 +1549,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM25F1219_1900_19AQMM22D0038_1900/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1315,7 +1642,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_9594CS27F0009_9594_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1418,7 +1745,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00021_7529_75N95021D00012_7529/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1533,7 +1860,7 @@
         "name": "War.gov",
         "source_type": "announcement",
         "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       },
@@ -1541,7 +1868,7 @@
         "name": "Pipeworx",
         "source_type": "retrieval_fallback",
         "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": false
       }
@@ -1638,7 +1965,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_693KA924F00056_6920_693KA922A00140_6920/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1741,7 +2068,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_89303327FEM000048_8900_89303022AMA000041_8900/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1844,7 +2171,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PC5427P0002_4740_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1951,7 +2278,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N94025F00008_7529_75N94025D00002_7529/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -2053,7 +2380,7 @@
         "name": "War.gov",
         "source_type": "announcement",
         "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       },
@@ -2061,7 +2388,7 @@
         "name": "Pipeworx",
         "source_type": "retrieval_fallback",
         "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": false
       }
@@ -2168,7 +2495,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM22F1028_1900_19AQMM19D0021_1900/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -2271,7 +2598,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5227F0047_4740_47PM0525D0008_4740/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
+        "retrieved_at": "2026-12-15T08:41:40Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -2290,315 +2617,6 @@
         "contact_quality": "medium",
         "source_name": "SAM.gov Entity Management",
         "source_url": "https://sam.gov/entity/PNFDFKKWUCB3/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company",
-    "recipient_in_moco": true,
-    "performance_in_moco": false
-  },
-  {
-    "id": "moco-12a04f7c96a80f6b",
-    "announcement_date": "2026-12-11",
-    "action_date": "2026-12-11",
-    "company": {
-      "company_id": "uei-fb1ysmjs66b6",
-      "canonical_name": "CC&C MANAGEMENT SERVICES, LLC",
-      "legal_name": "CC&C MANAGEMENT SERVICES, LLC",
-      "uei": "FB1YSMJS66B6",
-      "ultimate_parent": null,
-      "hq_city": "ROCKVILLE",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "ROCKVILLE",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": 147569.19,
-      "amount_display": "$147.6K",
-      "agency": "Department of Agriculture",
-      "subagency": "Office of the Chief Financial Officer",
-      "contract_number": "128PTA27F0030",
-      "award_id": "128PTA27F0030",
-      "description": "UNITED STATES DEPARTMENT OF AGRICULTURE'S NATIONAL CAPITAL REGION'S OFFICE MOVING SERVICES BLANKET PURCHASE AGREEMENT",
-      "naics": "484210",
-      "psc": "V301",
-      "award_type": "BPA CALL",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "ROCKVILLE, MD",
-      "place_of_performance": "WASHINGTON, DC",
-      "work_locations": [
-        "WASHINGTON, DC"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": null
-    },
-    "classification": {
-      "primary": "Other",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_128PTA27F0030_1205_12314426A0022_1205/",
-      "retrieved_at": "2026-12-14T02:29:51Z",
-      "announcement_date": "2026-12-11",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_128PTA27F0030_1205_12314426A0022_1205/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
-        "announcement_date": "2026-12-11",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "FELTON MILLER",
-        "title": "CEO",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/FB1YSMJS66B6/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company",
-    "recipient_in_moco": true,
-    "performance_in_moco": false
-  },
-  {
-    "id": "moco-0b5a1ab3c17b3e04",
-    "announcement_date": "2026-12-11",
-    "action_date": "2026-12-11",
-    "company": {
-      "company_id": "uei-y3fcqr7fw2e1",
-      "canonical_name": "KELLY SERVICES, INC.",
-      "legal_name": "KELLY SERVICES, INC.",
-      "uei": "Y3FCQR7FW2E1",
-      "ultimate_parent": null,
-      "hq_city": "TROY",
-      "hq_state": null,
-      "hq_county": null,
-      "hq_verified": false,
-      "hq_status": "not_moco",
-      "hq_confidence": 0.0,
-      "moco_city": "TROY",
-      "moco_basis": null,
-      "moco_confidence": 0.0
-    },
-    "award": {
-      "amount": 208795.68,
-      "amount_display": "$208.8K",
-      "agency": "Department of Health and Human Services",
-      "subagency": "National Institutes of Health",
-      "contract_number": "75N98027F00022",
-      "award_id": "75N98027F00022",
-      "description": "SOAR TO # 824 (CSR-267489)",
-      "naics": "541690",
-      "psc": "R499",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "TROY, MI",
-      "place_of_performance": "BETHESDA, MD",
-      "work_locations": [
-        "BETHESDA, MD"
-      ],
-      "recipient_moco_evidence": null,
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Professional Services",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00022_7529_75N95021D00012_7529/",
-      "retrieved_at": "2026-12-14T02:29:51Z",
-      "announcement_date": "2026-12-11",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00022_7529_75N95021D00012_7529/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
-        "announcement_date": "2026-12-11",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": null,
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Sarah Porter",
-        "title": "Vice President",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/Y3FCQR7FW2E1/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "outside_company_working_in_moco",
-    "recipient_in_moco": false,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-04d55cc22f690120",
-    "announcement_date": "2026-12-11",
-    "action_date": "2026-12-11",
-    "company": {
-      "company_id": "uei-lsaxq3nvxc77",
-      "canonical_name": "INTEGRAL FEDERAL, INC.",
-      "legal_name": "INTEGRAL FEDERAL, INC.",
-      "uei": "LSAXQ3NVXC77",
-      "ultimate_parent": null,
-      "hq_city": "ROCKVILLE",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "ROCKVILLE",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": 2900000.0,
-      "amount_display": "$2.9M",
-      "agency": "Department of State",
-      "subagency": "Department of State",
-      "contract_number": "19AQMM26F1518",
-      "award_id": "19AQMM26F1518",
-      "description": "NEXTGEN PRINTERS AND RELATED EQUIPMENT AND SERVICES",
-      "naics": "333244",
-      "psc": "3610",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "ROCKVILLE, MD",
-      "place_of_performance": "MCLEAN, VA",
-      "work_locations": [
-        "MCLEAN, VA"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": null
-    },
-    "classification": {
-      "primary": "Other",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26F1518_1900_SAQMMA17D0163_1900/",
-      "retrieved_at": "2026-12-14T02:29:51Z",
-      "announcement_date": "2026-12-11",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26F1518_1900_SAQMMA17D0163_1900/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
-        "announcement_date": "2026-12-11",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Manuel Mendez",
-        "title": "Chief Financial Officer",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/LSAXQ3NVXC77/coreData?status=Active",
         "verified_date": null
       },
       "federal": null
