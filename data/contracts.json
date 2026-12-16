@@ -1,5 +1,322 @@
 [
   {
+    "id": "moco-f3b533784addd9d8",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-jmvmggnjga29",
+      "canonical_name": "GOVPLACE, LLC",
+      "legal_name": "GOVPLACE, LLC",
+      "uei": "JMVMGGNJGA29",
+      "ultimate_parent": null,
+      "hq_city": "BETHESDA",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "BETHESDA",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 118009.24,
+      "amount_display": "$118K",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Coast Guard",
+      "contract_number": "70Z0G327FAPP10003",
+      "award_id": "70Z0G327FAPP10003",
+      "description": "SOFTWARE: SAP NS2 SYBASE ENTERPRISE SUPPORT AND MAINTENANCE RENEWAL",
+      "naics": "541519",
+      "psc": "7A21",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "BETHESDA, MD",
+      "place_of_performance": "BETHESDA, MD",
+      "work_locations": [
+        "BETHESDA, MD"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_70Z0G327FAPP10003_7008_NNG15SC77B_8000/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_70Z0G327FAPP10003_7008_NNG15SC77B_8000/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Autumn Trevino",
+        "title": "Contracts Manager",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/JMVMGGNJGA29/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company_working_in_moco",
+    "recipient_in_moco": true,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-e89197a260356efc",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-dt8kjhzxvjh5",
+      "canonical_name": "CARAHSOFT TECHNOLOGY CORP",
+      "legal_name": "CARAHSOFT TECHNOLOGY CORP",
+      "uei": "DT8KJHZXVJH5",
+      "ultimate_parent": null,
+      "hq_city": "RESTON",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "RESTON",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 60434.11,
+      "amount_display": "$60.4K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "National Institutes of Health",
+      "contract_number": "75N98024P00415",
+      "award_id": "75N98024P00415",
+      "description": "MOD0004 ISSUED TO EXERCISE OPTION YEAR #3 FOR ACQUIA CLOUD ENTERPRISE AND TO CHANGE CO QUOTE# 61822544 POP: 1/1/2027 - 12/31/2027",
+      "naics": "513210",
+      "psc": "R799",
+      "award_type": "PURCHASE ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "RESTON, VA",
+      "place_of_performance": "BETHESDA, MD",
+      "work_locations": [
+        "BETHESDA, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98024P00415_7529_-NONE-_-NONE-/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98024P00415_7529_-NONE-_-NONE-/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "CRAIG ABOD",
+        "title": null,
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/DT8KJHZXVJH5/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-e1c764ef3015d3b7",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-fhawfvpam5z4",
+      "canonical_name": "ASSOCIATION OF PUBLIC HEALTH LABORATORIES, INC. (THE)",
+      "legal_name": "ASSOCIATION OF PUBLIC HEALTH LABORATORIES, INC. (THE)",
+      "uei": "FHAWFVPAM5Z4",
+      "ultimate_parent": null,
+      "hq_city": "BETHESDA",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "BETHESDA",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 50400.0,
+      "amount_display": "$50.4K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "Indian Health Service",
+      "contract_number": "75H70426P00001",
+      "award_id": "75H70426P00001",
+      "description": "EXERCISE OY1-ELECTRONIC LAB REPORTING SERVICES THAT SUPPORT THE IHS RESOURCE PATIENT MANAGEMENT SYSTEM ELECTRONIC HEALTH RECORD (RPMS EHR) ELECTRONIC LAB REPORTING (AIMS)",
+      "naics": "813920",
+      "psc": "R499",
+      "award_type": "PURCHASE ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "BETHESDA, MD",
+      "place_of_performance": "ROCKVILLE, MD",
+      "work_locations": [
+        "ROCKVILLE, MD"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Professional Services",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H70426P00001_7527_-NONE-_-NONE-/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H70426P00001_7527_-NONE-_-NONE-/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "CAROL Clark",
+        "title": "Chief Operating Officer",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/FHAWFVPAM5Z4/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company_working_in_moco",
+    "recipient_in_moco": true,
+    "performance_in_moco": true
+  },
+  {
     "id": "moco-d4b59ce444669e97",
     "announcement_date": "2026-12-14",
     "action_date": "2026-12-14",
@@ -71,7 +388,7 @@
         "name": "War.gov",
         "source_type": "announcement",
         "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/",
-        "retrieved_at": "2026-12-15T08:41:40Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-14",
         "primary": true
       },
@@ -79,7 +396,7 @@
         "name": "Pipeworx",
         "source_type": "retrieval_fallback",
         "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
-        "retrieved_at": "2026-12-15T08:41:40Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-14",
         "primary": false
       }
@@ -99,6 +416,319 @@
     "market_relationship": "moco_company",
     "recipient_in_moco": true,
     "performance_in_moco": false
+  },
+  {
+    "id": "moco-cf2358d44933bfb3",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-jeandjtz8hj3",
+      "canonical_name": "FCN, INC.",
+      "legal_name": "FCN, INC.",
+      "uei": "JEANDJTZ8HJ3",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 41970.0,
+      "amount_display": "$42K",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "contract_number": "80NSSC27FA144",
+      "award_id": "80NSSC27FA144",
+      "description": "SAMSUNG SSD'S",
+      "naics": "541519",
+      "psc": "7E20",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "ROCKVILLE, MD",
+      "work_locations": [
+        "ROCKVILLE, MD"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NSSC27FA144_8000_NNG15SC71B_8000/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NSSC27FA144_8000_NNG15SC71B_8000/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Chris Gartin",
+        "title": "Operations Manager",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/JEANDJTZ8HJ3/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company_working_in_moco",
+    "recipient_in_moco": true,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-c8bd67389ca2e29a",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-z5llhnexm9l8",
+      "canonical_name": "CARTRIDGE TECHNOLOGIES, LLC",
+      "legal_name": "CARTRIDGE TECHNOLOGIES, LLC",
+      "uei": "Z5LLHNEXM9L8",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": -460.95,
+      "amount_display": "$-461",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Immigration and Customs Enforcement",
+      "contract_number": "70CMSD23FR0000068",
+      "award_id": "70CMSD23FR0000068",
+      "description": "THIS MODIFICATION DE-OBLIGATES EXCESS FUNDS FROM THE OFFICE OF ASSET AND FACILITIES MANAGEMENT FOR THE MAINTENANCE OF MULTI-FUNCTIONAL DEVICES FOR ITS WASHINGTON DC OFFICE.",
+      "naics": "811212",
+      "psc": "J074",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "WASHINGTON, DC",
+      "work_locations": [
+        "WASHINGTON, DC"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD23FR0000068_7012_GS03F0151X_4732/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD23FR0000068_7012_GS03F0151X_4732/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Colin Murphy",
+        "title": "CEO",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/Z5LLHNEXM9L8/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-c84967832f534143",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-pegrg88nn3t8",
+      "canonical_name": "EAGLE HILL CONSULTING, LLC",
+      "legal_name": "EAGLE HILL CONSULTING, LLC",
+      "uei": "PEGRG88NN3T8",
+      "ultimate_parent": null,
+      "hq_city": "ARLINGTON",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "ARLINGTON",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": -49482.43,
+      "amount_display": "$-49.5K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "Food and Drug Administration",
+      "contract_number": "75F40123F19048",
+      "award_id": "75F40123F19048",
+      "description": "BUSINESS PROCESS IMPROVEMENT/STRATEGIC PLANNING SERVICES",
+      "naics": "541611",
+      "psc": "R406",
+      "award_type": "BPA CALL",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ARLINGTON, VA",
+      "place_of_performance": "SILVER SPRING, MD",
+      "work_locations": [
+        "SILVER SPRING, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Professional Services",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40123F19048_7524_75F40122A00009_7524/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40123F19048_7524_75F40122A00009_7524/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "MELISSA L JEZIOR",
+        "title": "President & CEO",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/PEGRG88NN3T8/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
   },
   {
     "id": "moco-c662142d06a8feb6",
@@ -172,7 +802,7 @@
         "name": "War.gov",
         "source_type": "announcement",
         "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4677487/contracts-for-dec-14-2026/",
-        "retrieved_at": "2026-12-15T08:41:40Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-14",
         "primary": true
       },
@@ -180,7 +810,7 @@
         "name": "Pipeworx",
         "source_type": "retrieval_fallback",
         "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
-        "retrieved_at": "2026-12-15T08:41:40Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-14",
         "primary": false
       }
@@ -210,6 +840,1014 @@
     "market_relationship": "moco_company",
     "recipient_in_moco": true,
     "performance_in_moco": false
+  },
+  {
+    "id": "moco-bde84f6ed25ed8c6",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-c17qjnvq1h56",
+      "canonical_name": "KILIUDA CONSULTING, LLC",
+      "legal_name": "KILIUDA CONSULTING, LLC",
+      "uei": "C17QJNVQ1H56",
+      "ultimate_parent": null,
+      "hq_city": "ANCHORAGE",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "ANCHORAGE",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 282229.2,
+      "amount_display": "$282.2K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "National Institutes of Health",
+      "contract_number": "75N91026F00003",
+      "award_id": "75N91026F00003",
+      "description": "EXECUTIVE ASSISTANT 5",
+      "naics": "541611",
+      "psc": "R431",
+      "award_type": "BPA CALL",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ANCHORAGE, AK",
+      "place_of_performance": "BETHESDA, MD",
+      "work_locations": [
+        "BETHESDA, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Professional Services",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N91026F00003_7529_75N91022A00001_7529/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N91026F00003_7529_75N91022A00001_7529/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Heidi Landgraf",
+        "title": "President",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/C17QJNVQ1H56/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-7f323710e42627a0",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-jeandjtz8hj3",
+      "canonical_name": "FCN, INC.",
+      "legal_name": "FCN, INC.",
+      "uei": "JEANDJTZ8HJ3",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 25491.0,
+      "amount_display": "$25.5K",
+      "agency": "Consumer Financial Protection Bureau",
+      "subagency": "Consumer Financial Protection Bureau",
+      "contract_number": "9531CB27F0009",
+      "award_id": "9531CB27F0009",
+      "description": "PUPPET LICENSE RENEWAL",
+      "naics": "541519",
+      "psc": "7A20",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "ROCKVILLE, MD",
+      "work_locations": [
+        "ROCKVILLE, MD"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_9531CB27F0009_955F_NNG15SC71B_8000/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_9531CB27F0009_955F_NNG15SC71B_8000/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Chris Gartin",
+        "title": "Operations Manager",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/JEANDJTZ8HJ3/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company_working_in_moco",
+    "recipient_in_moco": true,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-7b33d9fdebb6b36b",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-t8jge1le8933",
+      "canonical_name": "POLITICO, LLC",
+      "legal_name": "POLITICO, LLC",
+      "uei": "T8JGE1LE8933",
+      "ultimate_parent": null,
+      "hq_city": "ARLINGTON",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "ARLINGTON",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 0.0,
+      "amount_display": "$0",
+      "agency": "Department of Health and Human Services",
+      "subagency": "Food and Drug Administration",
+      "contract_number": "75F40122P00110",
+      "award_id": "75F40122P00110",
+      "description": "POLITICO PRO SUBSCRIPTION",
+      "naics": "519130",
+      "psc": "7630",
+      "award_type": "PURCHASE ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ARLINGTON, VA",
+      "place_of_performance": "SILVER SPRING, MD",
+      "work_locations": [
+        "SILVER SPRING, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40122P00110_7524_-NONE-_-NONE-/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40122P00110_7524_-NONE-_-NONE-/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": null,
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-684d08b79708b809",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-d83qggap88z7",
+      "canonical_name": "MEDIAFORCE LLC",
+      "legal_name": "MEDIAFORCE LLC",
+      "uei": "D83QGGAP88Z7",
+      "ultimate_parent": null,
+      "hq_city": "ANNAPOLIS",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "ANNAPOLIS",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": -462402.97,
+      "amount_display": "$-462.4K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "Food and Drug Administration",
+      "contract_number": "75F40122F80310",
+      "award_id": "75F40122F80310",
+      "description": "DISSEMINATION OF FDA EDUCATION AND OUTREACH CAMPAIGN PUBLIC SERVICE ANNOUNCEMENTS",
+      "naics": "541810",
+      "psc": "R499",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ANNAPOLIS, MD",
+      "place_of_performance": "SILVER SPRING, MD",
+      "work_locations": [
+        "SILVER SPRING, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Professional Services",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40122F80310_7524_GS07F0547U_4730/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40122F80310_7524_GS07F0547U_4730/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": null,
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-3b10c12a1220c26d",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-dzk7bkzmhdh1",
+      "canonical_name": "AMERITEL COMMUNICATIONS CORPORATION",
+      "legal_name": "AMERITEL COMMUNICATIONS CORPORATION",
+      "uei": "DZK7BKZMHDH1",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 0.0,
+      "amount_display": "$0",
+      "agency": "Department of Homeland Security",
+      "subagency": "Office of Procurement Operations",
+      "contract_number": "70RFP423FRE500011",
+      "award_id": "70RFP423FRE500011",
+      "description": "MULTIFUNCTIONAL DEVICES FOR FPS REGION 5",
+      "naics": "333316",
+      "psc": "W099",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "ROSELLE, IL",
+      "work_locations": [
+        "ROSELLE, IL"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_70RFP423FRE500011_7001_GS03F102CA_4732/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_70RFP423FRE500011_7001_GS03F102CA_4732/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "HENRY L JALETTE",
+        "title": "VP",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/DZK7BKZMHDH1/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-358ca74f0034126e",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-rxnur4g46ng3",
+      "canonical_name": "JOHNSON CONTROLS GOVERNMENT SYSTEMS, LLC",
+      "legal_name": "JOHNSON CONTROLS GOVERNMENT SYSTEMS, LLC",
+      "uei": "RXNUR4G46NG3",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 0.0,
+      "amount_display": "$0",
+      "agency": "General Services Administration",
+      "subagency": "Public Buildings Service",
+      "contract_number": "47PM0721F0094",
+      "award_id": "47PM0721F0094",
+      "description": "SCOPE CHANGE FOR WH DECOUPLING MOD PS0026",
+      "naics": "541330",
+      "psc": "B540",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "WASHINGTON, DC",
+      "work_locations": [
+        "WASHINGTON, DC"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PM0721F0094_4740_DEEE0008032_8900/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PM0721F0094_4740_DEEE0008032_8900/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Stephen M Kachmar",
+        "title": "Sr Director of Sales",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/RXNUR4G46NG3/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-32d58d87667b6c69",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-fhn9sntdl424",
+      "canonical_name": "VISIOPHARM CORPORATION",
+      "legal_name": "VISIOPHARM CORPORATION",
+      "uei": "FHN9SNTDL424",
+      "ultimate_parent": null,
+      "hq_city": "BROOMFIELD",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "BROOMFIELD",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 94103.44,
+      "amount_display": "$94.1K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "National Institutes of Health",
+      "contract_number": "75N98027P00236",
+      "award_id": "75N98027P00236",
+      "description": "NIEHS: SERVICE: ANNUAL MAINTENANCE AGREEMENT: SEVERABLE",
+      "naics": "513210",
+      "psc": "7A21",
+      "award_type": "PURCHASE ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "BROOMFIELD, CO",
+      "place_of_performance": "BETHESDA, MD",
+      "work_locations": [
+        "BETHESDA, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00236_7529_-NONE-_-NONE-/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00236_7529_-NONE-_-NONE-/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": null,
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-26ea92995790637e",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-ckt7almjzl25",
+      "canonical_name": "VETS SYNERGETIC GROUP LLC",
+      "legal_name": "VETS SYNERGETIC GROUP LLC",
+      "uei": "CKT7ALMJZL25",
+      "ultimate_parent": null,
+      "hq_city": "LEESBURG",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "LEESBURG",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": -25446.08,
+      "amount_display": "$-25.4K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "Food and Drug Administration",
+      "contract_number": "75F40125F19021",
+      "award_id": "75F40125F19021",
+      "description": "RESEARCHER II",
+      "naics": "541990",
+      "psc": "R799",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "LEESBURG, VA",
+      "place_of_performance": "SILVER SPRING, MD",
+      "work_locations": [
+        "SILVER SPRING, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40125F19021_7524_75F40124D00020_7524/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40125F19021_7524_75F40124D00020_7524/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Ketki Shah",
+        "title": "Principal",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/CKT7ALMJZL25/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-20f311d8287e67dd",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-hmukzakdnsj4",
+      "canonical_name": "CHAKRA CONSULTING, INC.",
+      "legal_name": "CHAKRA CONSULTING, INC.",
+      "uei": "HMUKZAKDNSJ4",
+      "ultimate_parent": null,
+      "hq_city": "CLARKSBURG",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "CLARKSBURG",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 65322.0,
+      "amount_display": "$65.3K",
+      "agency": "Department of Commerce",
+      "subagency": "National Institute of Standards and Technology",
+      "contract_number": "1333ND27F0010",
+      "award_id": "1333ND27F0010",
+      "description": "OU77-FY27-126-NEW - THE PURPOSE OF THIS REQUIREMENT IS TO PROVIDE SERVICES TO SUPPORT THE EVALUATION INFRASTRUCTURE OF NIST HUMAN LANGUAGE TECHNOLOGIES (HLT) AND AI EVALUATION PROGRAMS.",
+      "naics": "541519",
+      "psc": "DA01",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "CLARKSBURG, MD",
+      "place_of_performance": "GAITHERSBURG, MD",
+      "work_locations": [
+        "GAITHERSBURG, MD"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0010_1341_1333ND21DNB770020_1341/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0010_1341_1333ND21DNB770020_1341/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Niti Sayal",
+        "title": "Ms.",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/HMUKZAKDNSJ4/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company_working_in_moco",
+    "recipient_in_moco": true,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-035e2d0cca201a25",
+    "announcement_date": "2026-12-14",
+    "action_date": "2026-12-14",
+    "company": {
+      "company_id": "uei-ckt7almjzl25",
+      "canonical_name": "VETS SYNERGETIC GROUP LLC",
+      "legal_name": "VETS SYNERGETIC GROUP LLC",
+      "uei": "CKT7ALMJZL25",
+      "ultimate_parent": null,
+      "hq_city": "LEESBURG",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "LEESBURG",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 0.0,
+      "amount_display": "$0",
+      "agency": "Department of Health and Human Services",
+      "subagency": "Food and Drug Administration",
+      "contract_number": "75F40126F19067",
+      "award_id": "75F40126F19067",
+      "description": "SODIUM REDUCTION INITIATIVE DATA & ANALYTICAL SUPPORT",
+      "naics": "541990",
+      "psc": "B529",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "LEESBURG, VA",
+      "place_of_performance": "SILVER SPRING, MD",
+      "work_locations": [
+        "SILVER SPRING, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40126F19067_7524_75F40124D00020_7524/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-14",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40126F19067_7524_75F40124D00020_7524/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Ketki Shah",
+        "title": "Principal",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/CKT7ALMJZL25/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
+    "performance_in_moco": true
   },
   {
     "id": "moco-b1ff5b8d5391d43b",
@@ -291,7 +1929,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM25F0025_1900_GS35F720GA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-13",
         "primary": true
       }
@@ -310,6 +1948,113 @@
         "contact_quality": "medium",
         "source_name": "SAM.gov Entity Management",
         "source_url": "https://sam.gov/entity/WDAKBC8NA214/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company_working_in_moco",
+    "recipient_in_moco": true,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-fed334cf7a5a941d",
+    "announcement_date": "2026-12-11",
+    "action_date": "2026-12-11",
+    "company": {
+      "company_id": "uei-jeandjtz8hj3",
+      "canonical_name": "FCN, INC.",
+      "legal_name": "FCN, INC.",
+      "uei": "JEANDJTZ8HJ3",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 473665.84,
+      "amount_display": "$473.7K",
+      "agency": "National Aeronautics and Space Administration",
+      "subagency": "National Aeronautics and Space Administration",
+      "contract_number": "80TECH27FA038",
+      "award_id": "80TECH27FA038",
+      "description": "THIS DELIVERY ORDER IS TO PURCHASE FY27 BMC HELIX SOFTWARE RENEWAL FOR MARSHALL SPACE CENTER (MSFC).",
+      "naics": "541519",
+      "psc": "DA10",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "ROCKVILLE, MD",
+      "work_locations": [
+        "ROCKVILLE, MD"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Software / IT",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_80TECH27FA038_8000_NNG15SC71B_8000/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-11",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_80TECH27FA038_8000_NNG15SC71B_8000/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-11",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Chris Gartin",
+        "title": "Operations Manager",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/JEANDJTZ8HJ3/coreData?status=Active",
         "verified_date": null
       },
       "federal": null
@@ -394,7 +2139,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00020_7529_75N95021D00012_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -497,7 +2242,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00019_7529_75N95021D00012_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -600,7 +2345,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_89233121FNA400380_8900_GS00F0004T_4730/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -703,7 +2448,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_89603026F0010_8960_47QSMS24D0010_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -806,7 +2551,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00437_6920_6973GH26D00022_6920/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -909,7 +2654,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C24824N1039_3600_36C24824D0030_3600/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1002,7 +2747,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_29FTC127F0005_2900_80TECH26D1414_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1105,7 +2850,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1333ND27F0004_1341_1333ND21DNB770022_1341/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1208,7 +2953,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N96022F00055_7529_GS00F173CA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1315,7 +3060,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD25FC0000044_7012_70CTD023A00000001_7012/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       },
@@ -1323,7 +3068,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2032H526F00124_2050_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       },
@@ -1331,7 +3076,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD25FC0000045_7012_70CTD023A00000001_7012/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       },
@@ -1339,7 +3084,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2023H226F00084_2050_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       }
@@ -1442,7 +3187,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2043FY27F00017_2050_47QSWA18D008F_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1549,7 +3294,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM25F1219_1900_19AQMM22D0038_1900/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1642,7 +3387,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_9594CS27F0009_9594_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1745,7 +3490,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00021_7529_75N95021D00012_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1860,7 +3605,7 @@
         "name": "War.gov",
         "source_type": "announcement",
         "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       },
@@ -1868,7 +3613,7 @@
         "name": "Pipeworx",
         "source_type": "retrieval_fallback",
         "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       }
@@ -1965,7 +3710,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_693KA924F00056_6920_693KA922A00140_6920/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1984,6 +3729,109 @@
         "contact_quality": "medium",
         "source_name": "SAM.gov Entity Management",
         "source_url": "https://sam.gov/entity/NUAYTCL5HMH7/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-49e290106319b38a",
+    "announcement_date": "2026-12-11",
+    "action_date": "2026-12-11",
+    "company": {
+      "company_id": "uei-nkuft4rgwye3",
+      "canonical_name": "ROMANA PROSPERITY CONSTRUCTION CORPORATION",
+      "legal_name": "ROMANA PROSPERITY CONSTRUCTION CORPORATION",
+      "uei": "NKUFT4RGWYE3",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 57020.0,
+      "amount_display": "$57K",
+      "agency": "Smithsonian Institution",
+      "subagency": "Smithsonian Institution",
+      "contract_number": "33330226FF0010337",
+      "award_id": "33330226FF0010337",
+      "description": "NPM: UPGRADE LIGHTING AND A/V CONTROL SYSTEMS.",
+      "naics": "236220",
+      "psc": "Z1JA",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "WASHINGTON, DC",
+      "work_locations": [
+        "WASHINGTON, DC"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_33330226FF0010337_3300_33330222DF0010004_3300/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-11",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_33330226FF0010337_3300_33330222DF0010004_3300/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-11",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Jorge Noda",
+        "title": "Executive Director",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/NKUFT4RGWYE3/coreData?status=Active",
         "verified_date": null
       },
       "federal": null
@@ -2068,7 +3916,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_89303327FEM000048_8900_89303022AMA000041_8900/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -2171,7 +4019,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PC5427P0002_4740_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -2278,7 +4126,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N94025F00008_7529_75N94025D00002_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -2380,7 +4228,7 @@
         "name": "War.gov",
         "source_type": "announcement",
         "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       },
@@ -2388,7 +4236,7 @@
         "name": "Pipeworx",
         "source_type": "retrieval_fallback",
         "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       }
@@ -2495,7 +4343,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM22F1028_1900_19AQMM19D0021_1900/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -2598,7 +4446,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5227F0047_4740_47PM0525D0008_4740/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -2701,7 +4549,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_128PTA27F0030_1205_12314426A0022_1205/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -2804,7 +4652,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00022_7529_75N95021D00012_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -2907,7 +4755,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_19AQMM26F1518_1900_SAQMMA17D0163_1900/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -3010,7 +4858,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_692M1526F00061_6920_692M1523D00002_6920/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -3113,7 +4961,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M223FNWWE0141_1330_GS35F0253T_4730/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -3206,7 +5054,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00445_6920_6973GH26D00022_6920/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -3309,7 +5157,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80064_7571_NNG15SD70B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -3412,7 +5260,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1331L526F13ES0073_1301_1331L521A13ES0013_1301/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -3519,7 +5367,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1331L525F0021_1301_1331L521A13ES0013_1301/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -3544,6 +5392,109 @@
     },
     "market_relationship": "moco_company_working_in_moco",
     "recipient_in_moco": true,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-ed7037cbb16d3f00",
+    "announcement_date": "2026-12-10",
+    "action_date": "2026-12-10",
+    "company": {
+      "company_id": "uei-eb6lpdelzew1",
+      "canonical_name": "COHERENT NA, INC.",
+      "legal_name": "COHERENT NA, INC.",
+      "uei": "EB6LPDELZEW1",
+      "ultimate_parent": null,
+      "hq_city": "SANTA CLARA",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "SANTA CLARA",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 16500.0,
+      "amount_display": "$16.5K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "National Institutes of Health",
+      "contract_number": "75N98027P00207",
+      "award_id": "75N98027P00207",
+      "description": "NINDS: SERVICE: MAINTENANCE AGREEMENT FOR CHAMELEON DISCOVERY NX LASER: SEVERABLE",
+      "naics": "811310",
+      "psc": "J066",
+      "award_type": "PURCHASE ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "SANTA CLARA, CA",
+      "place_of_performance": "BETHESDA, MD",
+      "work_locations": [
+        "BETHESDA, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00207_7529_-NONE-_-NONE-/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-10",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00207_7529_-NONE-_-NONE-/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-10",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Robert Morgan",
+        "title": "Associate General Counsel",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/EB6LPDELZEW1/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
     "performance_in_moco": true
   },
   {
@@ -3622,7 +5573,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_50310222F0184_5000_50310221G0006_5000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -3725,7 +5676,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_50310222F0128_5000_50310221G0006_5000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -3828,7 +5779,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PH5426F0166_4740_47PA0025D0001_4740/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -3931,7 +5882,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1331L527F0009_1301_1331L524A13ES0033_1301/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -4034,7 +5985,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1605TA26F00029_1605_1605TA26A0001_1605/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -4141,7 +6092,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75P00121P00070_7570_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -4244,7 +6195,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40123C00133_7524_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -4337,7 +6288,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80076_7571_NNG15SD70B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -4440,7 +6391,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD22FR0000034_7012_GS03F0151X_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -4461,6 +6412,99 @@
         "source_url": "https://sam.gov/entity/Z5LLHNEXM9L8/coreData?status=Active",
         "verified_date": null
       },
+      "federal": null
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-aca34002c8f43539",
+    "announcement_date": "2026-12-10",
+    "action_date": "2026-12-10",
+    "company": {
+      "company_id": "uei-gkdsp7fwelx6",
+      "canonical_name": "3LINKS TECHNOLOGIES, INC.",
+      "legal_name": "3LINKS TECHNOLOGIES, INC.",
+      "uei": "GKDSP7FWELX6",
+      "ultimate_parent": null,
+      "hq_city": "SILVER SPRING",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "SILVER SPRING",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 1908890.0,
+      "amount_display": "$1.9M",
+      "agency": "Department of Veterans Affairs",
+      "subagency": "Department of Veterans Affairs",
+      "contract_number": "36C10F25C0004",
+      "award_id": "36C10F25C0004",
+      "description": "EXERCISE OPTION YEAR ONE (1) EXTENDING POP FROM 12-17-2026 TO 12-16-2027.",
+      "naics": "238210",
+      "psc": "Z2AA",
+      "award_type": "DEFINITIVE CONTRACT",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "SILVER SPRING, MD",
+      "place_of_performance": "WASHINGTON, DC",
+      "work_locations": [
+        "WASHINGTON, DC"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C10F25C0004_3600_-NONE-_-NONE-/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-10",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C10F25C0004_3600_-NONE-_-NONE-/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-10",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": null,
       "federal": null
     },
     "market_relationship": "moco_company",
@@ -4543,7 +6587,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47QACA27F0022_4732_47QTCA22D006L_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -4636,7 +6680,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70B01C26F00001207_7014_70RDAD22A00000003_7001/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -4739,7 +6783,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_15B31627F00000012_1540_36F79726D0023_3600/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -4842,7 +6886,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40122P00016_7524_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -4945,7 +6989,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00205_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -5048,7 +7092,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_89243223CNE000030_8900_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -5151,7 +7195,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47QMCB26F0003_4732_GS35F295DA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -5254,7 +7298,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571PS27F68115_7571_75N95021D00011_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -5467,7 +7511,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H70426P00002_7527_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -5570,7 +7614,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H70427P00007_7527_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -5663,7 +7707,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_223034056_7524_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -5756,7 +7800,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_68HERL26F0182_6800_68HE0P24A0005_6800/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -5859,7 +7903,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70RFP126FRE400016_7001_70RFP124DE4000005_7001/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -5962,7 +8006,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00450_6920_6973GH26D00022_6920/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -6065,7 +8109,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_68HERF26F0012_6800_GS10F0168X_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -6168,7 +8212,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80070_7571_47QTCA22A000C_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -6275,7 +8319,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40127F19051_7524_75F40121A00023_7524/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -6378,7 +8422,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95027F00010_7529_75N95021D00011_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -6485,7 +8529,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00005_7529_75N95021D00013_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       },
@@ -6493,7 +8537,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00005_7529_75N95021D00010_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       }
@@ -6600,7 +8644,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N97025F00019_7529_47QTCA18D0081_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -6625,6 +8669,109 @@
     },
     "market_relationship": "moco_company_working_in_moco",
     "recipient_in_moco": true,
+    "performance_in_moco": true
+  },
+  {
+    "id": "moco-3b5fb0c691d053f8",
+    "announcement_date": "2026-12-10",
+    "action_date": "2026-12-10",
+    "company": {
+      "company_id": "uei-f8gueslhswj7",
+      "canonical_name": "GAP SOLUTIONS, INC.",
+      "legal_name": "GAP SOLUTIONS, INC.",
+      "uei": "F8GUESLHSWJ7",
+      "ultimate_parent": null,
+      "hq_city": "HERNDON",
+      "hq_state": null,
+      "hq_county": null,
+      "hq_verified": false,
+      "hq_status": "not_moco",
+      "hq_confidence": 0.0,
+      "moco_city": "HERNDON",
+      "moco_basis": null,
+      "moco_confidence": 0.0
+    },
+    "award": {
+      "amount": 124400.0,
+      "amount_display": "$124.4K",
+      "agency": "Department of Health and Human Services",
+      "subagency": "National Institutes of Health",
+      "contract_number": "75N95027F00009",
+      "award_id": "75N95027F00009",
+      "description": "SCIENTIFIC, OPERATIONS, AND ADMINISTRATIVE RESOURCES (SOAR) TO THE NIH",
+      "naics": "541690",
+      "psc": "R499",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "HERNDON, VA",
+      "place_of_performance": "ROCKVILLE, MD",
+      "work_locations": [
+        "ROCKVILLE, MD"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Professional Services",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95027F00009_7529_75N95021D00011_7529/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-10",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95027F00009_7529_75N95021D00011_7529/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-10",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": null,
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "EDSSON CONTRERAS",
+        "title": "DIRECTOR OF CONTRACTS",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/F8GUESLHSWJ7/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "outside_company_working_in_moco",
+    "recipient_in_moco": false,
     "performance_in_moco": true
   },
   {
@@ -6703,7 +8850,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571PS27F68008_7571_75N94024A00001_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -6806,7 +8953,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27P00010_7571_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -6899,7 +9046,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE27F80066_7571_80TECH26D1521_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -7002,7 +9149,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N97025F00006_7529_HHSN316201500040W_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -7105,7 +9252,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40123P00083_7524_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -7208,7 +9355,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2032H523F00017_2050_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -7315,7 +9462,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_86615723F00001_8600_47QRAA19D00B7_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -7418,7 +9565,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1333ND27P0003_1341_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -7511,7 +9658,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_80NSSC27FA133_8000_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -7614,7 +9761,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PD5227F0064_4740_47PH0223D0003_4740/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -7717,7 +9864,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99025P00119_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -7820,7 +9967,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5227F0044_4740_47PM0525D0008_4740/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -7927,7 +10074,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47QSSC27F2DTN_4732_47QSSC26A000H_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -8034,7 +10181,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2031JW27F00017_2046_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -8137,7 +10284,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_124PSA27F0152_1205_12314426A0022_1205/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -8163,6 +10310,113 @@
     "market_relationship": "moco_company",
     "recipient_in_moco": true,
     "performance_in_moco": false
+  },
+  {
+    "id": "moco-a259f9e658571285",
+    "announcement_date": "2026-12-09",
+    "action_date": "2026-12-09",
+    "company": {
+      "company_id": "uei-w2glkc92zh73",
+      "canonical_name": "QIAGEN, LLC",
+      "legal_name": "QIAGEN, LLC",
+      "uei": "W2GLKC92ZH73",
+      "ultimate_parent": null,
+      "hq_city": "GERMANTOWN",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "GERMANTOWN",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 203695.0,
+      "amount_display": "$203.7K",
+      "agency": "Department of Veterans Affairs",
+      "subagency": "Department of Veterans Affairs",
+      "contract_number": "36C26227N0245",
+      "award_id": "36C26227N0245",
+      "description": "REAGENTS",
+      "naics": "325413",
+      "psc": "6550",
+      "award_type": "BPA CALL",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "GERMANTOWN, MD",
+      "place_of_performance": "GERMANTOWN, MD",
+      "work_locations": [
+        "GERMANTOWN, MD"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": {
+        "basis": "federal_place_of_performance",
+        "confidence": 0.95,
+        "reason": "Montgomery County place of performance FIPS/county"
+      }
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C26227N0245_3600_36C26225A0011_3600/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-09",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C26227N0245_3600_36C26225A0011_3600/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-09",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "Ann Carlos",
+        "title": "Associate Director, Commercial Excellence Americas",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/W2GLKC92ZH73/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company_working_in_moco",
+    "recipient_in_moco": true,
+    "performance_in_moco": true
   },
   {
     "id": "moco-9db12f491e442861",
@@ -8240,7 +10494,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571MN27F66002_7571_75P00124D00004_7570/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -8337,7 +10591,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98125F00002_7529_75N98120D00055_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -8440,7 +10694,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C26127N0204_3600_36C10X24D0006_3600/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -8543,7 +10797,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_49100427F0021_4900_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -8646,7 +10900,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C26121P0349_3600_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -8753,7 +11007,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75R60227F34028_7526_75R60222A00023_7526/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -8856,7 +11110,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1331L527F0034_1301_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -8959,7 +11213,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_697DCK26C00153_6920_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -9052,7 +11306,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C10X27N0021_3600_36C10X23D0035_3600/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -9155,7 +11409,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70FA2022F00000016_7022_GS02Q16DCR0022_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -9258,7 +11512,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_95332A26F00042_9577_47QRAA18D00AE_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -9361,7 +11615,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2099AC27F00029_2001_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -9464,7 +11718,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_693JJ325F00029N_6925_47QTCA18D0081_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -9567,7 +11821,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PC0525P0005_4740_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -9670,7 +11924,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70B01C26F00000687_7014_GS28F0008U_4730/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -9777,7 +12031,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_16PBGC24F0044_1665_47QTCA19D00CB_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       },
@@ -9785,7 +12039,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2032H523F00818_2050_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       },
@@ -9793,7 +12047,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2032H521F00163_2050_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       },
@@ -9801,7 +12055,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2099CE26F00028_2099_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       }
@@ -10019,7 +12273,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1331L527F0008_1301_1331L524A13ES0033_1301/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -10122,7 +12376,110 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_140R8121F0207_1425_GS03F102CA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-09",
+        "primary": true
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": {
+        "name": "HENRY L JALETTE",
+        "title": "VP",
+        "email": null,
+        "phone": null,
+        "contact_type": "governmentbusinesspoc",
+        "contact_quality": "medium",
+        "source_name": "SAM.gov Entity Management",
+        "source_url": "https://sam.gov/entity/DZK7BKZMHDH1/coreData?status=Active",
+        "verified_date": null
+      },
+      "federal": null
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-10dd99eafc4c589c",
+    "announcement_date": "2026-12-09",
+    "action_date": "2026-12-09",
+    "company": {
+      "company_id": "uei-dzk7bkzmhdh1",
+      "canonical_name": "AMERITEL COMMUNICATIONS CORPORATION",
+      "legal_name": "AMERITEL COMMUNICATIONS CORPORATION",
+      "uei": "DZK7BKZMHDH1",
+      "ultimate_parent": null,
+      "hq_city": "ROCKVILLE",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.95,
+      "moco_city": "ROCKVILLE",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.95
+    },
+    "award": {
+      "amount": 15340.32,
+      "amount_display": "$15.3K",
+      "agency": "Department of Homeland Security",
+      "subagency": "U.S. Customs and Border Protection",
+      "contract_number": "70B03C22F00000574",
+      "award_id": "70B03C22F00000574",
+      "description": "OPTION YEAR 4 (10/01/26-9/30/27)",
+      "naics": "333316",
+      "psc": "W074",
+      "award_type": "DELIVERY ORDER",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": null,
+      "contract_type": null,
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": null
+    },
+    "location": {
+      "recipient_location": "ROCKVILLE, MD",
+      "place_of_performance": "IRVING, TX",
+      "work_locations": [
+        "IRVING, TX"
+      ],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.95,
+        "reason": "Montgomery County recipient FIPS/county"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Other",
+      "secondary": []
+    },
+    "source": {
+      "name": "USAspending",
+      "source_type": "structured_award",
+      "source_url": "https://www.usaspending.gov/award/CONT_AWD_70B03C22F00000574_7014_GS03F102CA_4732/",
+      "retrieved_at": "2026-12-16T20:19:12Z",
+      "announcement_date": "2026-12-09",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_70B03C22F00000574_7014_GS03F102CA_4732/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -10225,7 +12582,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C26127N0209_3600_36C10X24D0006_3600/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -10328,7 +12685,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027P00225_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -10431,7 +12788,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PJ5427F0033_4740_47PM0823D0002_4740/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -10534,7 +12891,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1332KP27C0003_1330_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -11142,7 +13499,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00438_6920_6973GH26D00022_6920/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -20271,7 +22628,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00016_7529_75N95021D00011_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       }
@@ -30104,8 +32461,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00452_6920_6973GH26D00022_6920/",
-        "retrieved_at": "2026-12-14T02:29:51Z",
-        "announcement_date": "2026-12-07",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -40929,7 +43286,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1605C124F00006_1605_1605C124D0003_1605/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -41547,8 +43904,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C24527N0172_3600_36C24526A0028_3600/",
-        "retrieved_at": "2026-12-02T09:03:03Z",
-        "announcement_date": "2026-11-25",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -46882,7 +49239,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99027F00004_7529_75N99024A00001_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -48145,7 +50502,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_6973GH26F00442_6920_6973GH26D00022_6920/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -49213,7 +51570,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_89243318CFE000003_8900_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -51212,7 +53569,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N93026F00004_7529_75N93019D00027_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       }
@@ -56565,7 +58922,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_693KA924F00072_6920_693KA922A00140_6920/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -60390,7 +62747,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_89303523FEM400032_8900_89303322DEM000067_8900/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -63355,7 +65712,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PM0224F0006_4740_47PM0518D0030_4740/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -64718,7 +67075,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N93025F00029_7529_75N93019D00024_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -65138,7 +67495,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_15F06727F0000016_1549_15F06725D0000406_1549/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -71889,7 +74246,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_80JSC024CA005_8000_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -77160,6 +79517,14 @@
         "retrieved_at": "2026-10-30T17:03:19Z",
         "announcement_date": "2026-10-23",
         "primary": true
+      },
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_47QSSC27F2LKH_4732_47QSSC26A000H_4732/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-13",
+        "primary": false
       }
     ],
     "match": {
@@ -78536,7 +80901,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40123F19046_7524_75F40119A10003_7524/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -80094,7 +82459,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99027F00001_7529_75N99023A00002_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -80920,7 +83285,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PE5427F0011_4740_47PF0022A0011_4740/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -81772,7 +84137,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47QSSC27F2EAT_4732_47QSSC26A000H_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       }
@@ -85724,7 +88089,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_140D0425F0920_1406_47QRAA19D001A_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -90659,7 +93024,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7200AA24M00001_7200_GS00F356GA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -93412,8 +95777,16 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00002_7529_75N98022D00014_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
+        "primary": false
+      },
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00002_7529_75N98026D00035_7529/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": false
       }
     ],
@@ -97787,7 +100160,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00001_7529_75N92023D00009_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       },
@@ -97795,8 +100168,16 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00001_7529_75N98024A00032_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
+        "primary": false
+      },
+      {
+        "name": "USAspending",
+        "source_type": "structured_award",
+        "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98027F00001_7529_75N98021A00053_7529/",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": false
       }
     ],
@@ -99681,7 +102062,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70LGLY24FGLB00127_7015_70RDAD20A00000003_7001/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -101894,7 +104275,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PD0224F0091_4740_47PD0223D0007_4740/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -103155,7 +105536,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C10B25F0024_3600_NNG15SD21B_8000/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -109358,7 +111739,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47QSSC27F2HSL_4732_47QSSC26A000H_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       }
@@ -113652,7 +116033,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_61320623F0005_6100_47QSMA21D08R3_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -114282,7 +116663,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_68HERH25F0235_6800_68HE0P24A0005_6800/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -114825,7 +117206,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47QSSC27F2ED1_4732_47QSSC26A000H_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       },
@@ -114833,7 +117214,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47QSSC27F2E1G_4732_47QSSC26A000H_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       }
@@ -115253,8 +117634,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70FA2026F00000017_7022_70FA2022A00000002_7022/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-09-30",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -116430,7 +118811,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99026F00006_7529_75N98026D00034_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       },
@@ -118402,7 +120783,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571MN26F80157_7571_47QRCA25DU159_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -119003,7 +121384,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98026F00001_7529_75N98026A00012_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       },
@@ -119075,7 +121456,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98026F00001_7529_75N98026D00076_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       },
@@ -119459,7 +121840,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98026F00001_7529_75N98026D00030_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       },
@@ -120505,8 +122886,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98026F00005_7529_75N99024D00016_7529/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-06-02",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": false
       },
       {
@@ -120831,8 +123212,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99022C00001_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-09-30",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -121370,7 +123751,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571MN26P00110_7571_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -122559,7 +124940,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98026F00333_7529_GS35F091CA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -125265,8 +127646,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75R60226F34001_7526_75R60226D00001_7526/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-05-14",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": false
       },
       {
@@ -126647,7 +129028,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_89243122FSC400414_8900_47QTCA19D005F_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -129094,7 +131475,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CMSD23FR0000202_7012_GS00Q14OADS111_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -131536,7 +133917,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40126F19005_7524_75F40124A00021_7524/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       },
@@ -133035,7 +135416,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N93021F00008_7529_75N93019D00027_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -138445,7 +140826,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99025F00002_7529_75N99019D00022_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       },
@@ -151867,8 +154248,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99026F00003_7529_75N99026D00019_7529/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-09-22",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": false
       },
       {
@@ -152436,7 +154817,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N92025F00001_7529_HHSN316201200155W_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       },
@@ -155832,8 +158213,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99026F00002_7529_75N99020D00008_7529/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-08-17",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": false
       },
       {
@@ -158423,7 +160804,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75P00125C00002_7570_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -163282,7 +165663,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98023F00003_7529_47QRAA21D0026_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -164989,7 +167370,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N97022F00043_7529_GS35F070CA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -167600,7 +169981,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40126F19006_7524_75F40125D00023_7524/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       }
@@ -170771,7 +173152,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99024F00001_7529_75N99019D00027_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -175488,7 +177869,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99026P00021_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -179506,7 +181887,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N94B26F00003_7529_47QRAA22D008N_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -180854,7 +183235,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571PS26F68010_7571_75N95021D00011_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -183433,7 +185814,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95025F00008_7529_75N95021D00019_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       }
@@ -188784,7 +191165,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_15DDHQ23F00001237_1524_HHSN316201200030W_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -191104,7 +193485,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1332KP26F0058_1330_1332KP22DNEEG0002_1330/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -192062,7 +194443,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_140D0426F0095_1406_GS35F386DA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -194936,7 +197317,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_31310023F0022_3100_HTC71123DC023_9700/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -204626,7 +207007,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N92025P00120_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -209538,7 +211919,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95025F00014_7529_75N95021D00010_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       },
@@ -233912,7 +236293,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_68HE0526F0040_6800_68HE0524A0002_6800/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -234019,7 +236400,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_28321326FA0010090_2800_28321321A00040015_2800/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -240165,7 +242546,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95025P00081_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -260791,7 +263172,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40125F19002_7524_75F40125D00023_7524/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       },
@@ -265103,8 +267484,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N93022F00001_7529_HHSN316201300006W_7529/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-09-17",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       },
       {
@@ -273207,7 +275588,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_15JC1V22P00000502_1501_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -275440,7 +277821,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_693KA925F00066_6920_693KA922A00066_6920/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -280524,7 +282905,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75P00126F37002_7570_HHSP233201800011B_7570/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -286150,7 +288531,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571PS26F80074_7571_75N95021D00013_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -300350,7 +302731,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N92025P00088_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -302698,7 +305079,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95025F00026_7529_75N95021D00012_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       }
@@ -314524,8 +316905,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M424F0190_1330_1305M421ANAAA0073_1330/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-09-11",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -317175,7 +319556,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70B04C24F00000384_7014_HHSN316201200132W_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -338080,7 +340461,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98026F00049_7529_GS35F694GA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       }
@@ -351875,7 +354256,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40126F19100_7524_75F40122D00031_7524/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       },
@@ -359811,7 +362192,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95025F00034_7529_75N95021D00010_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       },
@@ -361606,7 +363987,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40126F19010_7524_75F40125D00023_7524/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -361975,8 +364356,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M424F0136_1330_1305L419ANAAJ0008_1330/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-09-04",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -378305,7 +380686,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95025F00010_7529_75N95021D00013_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       },
@@ -378313,7 +380694,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95025F00010_7529_75N95021D00011_7529/",
-        "retrieved_at": "2026-12-15T08:41:40Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -425286,8 +427667,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_31310023F0012_3100_31310023D0003_3100/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-08-26",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -432064,7 +434445,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N97024F00018_7529_HHSN316201500010W_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -442585,7 +444966,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N92023F00002_7529_75N92021A00007_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -443437,7 +445818,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_7571TE26F80010_7571_47QTCA18D005N_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -444299,7 +446680,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_15A00025FAQ000141_1560_15A00025GAQA00225_1560/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -452270,7 +454651,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98026F00306_7529_GS00F009DA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -459350,7 +461731,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70FBR226F00000022_7022_70FB8024D00000001_7022/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -474261,8 +476642,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_68HERD23F0040_6800_47QTCA20D0006_4732/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-08-18",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -475527,7 +477908,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_31310024F0122_3100_47QTCA19D00HL_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -482659,7 +485040,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_31310025F0027_3100_31310023D0003_3100/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -484361,7 +486742,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2023H226P00233_2050_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -490324,7 +492705,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99024F00008_7529_75N99020D00005_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": false
       }
@@ -493020,8 +495401,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_31310023C0015_3100_-NONE-_-NONE-/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-08-12",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -494528,8 +496909,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_12314424F0355_1205_GS35F122BA_4732/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-08-12",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -495915,7 +498296,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95026F00006_7529_75N95021D00010_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       },
@@ -500409,7 +502790,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95025F00012_7529_75N95021D00010_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -506780,7 +509161,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1332KP24F0039_1330_1332KP24D0002_1330/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -522896,7 +525277,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_31310026F0041_3100_47QTCA19D00MZ_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -527787,7 +530168,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_68HERH25F0276_6800_68HE0P24A0003_6800/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -562195,7 +564576,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1332KQ22FNEEA0018_1330_HHSN316201200102W_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -562405,7 +564786,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_140D0421F0806_1406_47QRAA19D004U_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -566151,8 +568532,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N92025P00034_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-07-28",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -570785,7 +573166,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98026C00045_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -591329,7 +593710,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70SBUR23F00000138_7003_47QTCA18D00AX_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -593419,7 +595800,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_31310026C0013_3100_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -607831,7 +610212,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40126P00003_7524_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -618709,7 +621090,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47PC5426P0033_4740_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -619272,7 +621653,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_15JPSS25F00000629_1501_15JPSS24D00000125_1501/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -624609,8 +626990,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40126P00139_7524_-NONE-_-NONE-/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-07-15",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -633592,7 +635973,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H70426F80001_7527_140A1624D0044_1450/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -639034,7 +641415,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_693KA925F00007_6920_693KA922A00256_6920/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -648425,7 +650806,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_6913G625C100017_6901_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -679667,7 +682048,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M224F0005_1330_47QTCB21D0239_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -685691,7 +688072,7 @@
         "name": "War.gov",
         "source_type": "announcement",
         "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4674143/contracts-for-dec-11-2026/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       },
@@ -685699,7 +688080,7 @@
         "name": "Pipeworx",
         "source_type": "retrieval_fallback",
         "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       }
@@ -696136,7 +698517,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M225C0021_1330_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -703596,7 +705977,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_31310022F0092_3100_GS00F146DA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -713246,7 +715627,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_68HERL26F0040_6800_68HE0P24A0003_6800/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -713664,7 +716045,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70CTD024FR0000003_7012_GS35F397GA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -787429,7 +789810,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99024F00006_7529_75N99020D00023_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       }
@@ -790970,7 +793351,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75P00121F37004_7570_75P00118D00009_7570/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -807578,7 +809959,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_68HERH25F0196_6800_68HERH25A0010_6800/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -833726,7 +836107,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_50310220C0040_5000_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -846481,7 +848862,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95026F00007_7529_75N95021D00010_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       },
@@ -861299,7 +863680,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1333ND24PNB770637_1341_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -864594,7 +866975,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N95023F00005_7529_75N95022D00017_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": false
       }
@@ -882186,7 +884567,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M225F0056_1330_47QSEA22D001S_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -923549,7 +925930,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_89303326FEM000039_8900_89303022AMA000041_8900/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -962665,8 +965046,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40123P00243_7524_-NONE-_-NONE-/",
-        "retrieved_at": "2026-11-06T18:09:18Z",
-        "announcement_date": "2026-11-03",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -992629,7 +995010,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75FCMC23F0006_7530_GS10F0168X_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -1004156,8 +1006537,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40125F80211_7524_47QTCK18D0029_4732/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-05-19",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -1017423,8 +1019804,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N90026C00006_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-15T08:41:40Z",
-        "announcement_date": "2026-12-08",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -1065652,7 +1068033,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_15JA0524P00000015_1501_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -1076879,7 +1079260,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_31310021F0007_3100_31310020A0003_3100/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1099664,7 +1102045,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_68HERH24F0241_6800_68HERH24A0013_6800/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -1113694,7 +1116075,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75F40121F19069_7524_75F40119D10015_7524/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": false
       }
@@ -1139735,7 +1142116,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N98026P00282_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1163949,7 +1166330,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N94025F00002_7529_75N94022A00002_7529/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1201778,7 +1204159,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_140D0424F0791_1406_140D0420D0006_1406/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -1223086,7 +1225467,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M326F0019_1330_1305M321DNRMA0010_1330/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }
@@ -1273601,7 +1275982,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N93023C00055_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -1280448,7 +1282829,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_24322622F0073_2400_47QTCA21D007F_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -1298435,7 +1300816,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_31310026F0018_3100_GS35F596GA_4732/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1310808,8 +1313189,8 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N93024C00003_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-10-08T15:26:40Z",
-        "announcement_date": "2026-03-13",
+        "retrieved_at": "2026-12-16T20:19:12Z",
+        "announcement_date": "2026-12-14",
         "primary": true
       }
     ],
@@ -1327628,7 +1330009,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75N99024C00045_7529_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-11",
         "primary": true
       }
@@ -1388417,7 +1390798,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1332KP21FNEEA0044_1330_DOCST133017CQ0060_1330/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-09",
         "primary": true
       }
@@ -1408354,7 +1410735,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_28321326FA0010033_2800_28321321A00040018_2800/",
-        "retrieved_at": "2026-12-16T05:04:10Z",
+        "retrieved_at": "2026-12-16T20:19:12Z",
         "announcement_date": "2026-12-10",
         "primary": true
       }

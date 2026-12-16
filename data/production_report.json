@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16T05:04:10Z",
+  "generated_at": "2026-12-16T20:19:12Z",
   "contact_enrichment": {
-    "companies_examined": 3114,
+    "companies_examined": 3117,
     "company_contacts_found": 2394,
     "named_company_contacts": 2394,
     "company_contacts_with_email": 7,
@@ -13,11 +13,11 @@
   "bootstrap": {
     "previous_archive_records": 13743,
     "required_moco_record_floor": 470,
-    "moco_company_records": 7262,
+    "moco_company_records": 7275,
     "moco_record_floor_passed": true,
-    "outside_company_working_in_moco_records": 6481,
+    "outside_company_working_in_moco_records": 6491,
     "work_records_earliest_date": "2026-01-30",
-    "work_records_latest_date": "2026-12-11",
+    "work_records_latest_date": "2026-12-14",
     "largest_10": [
       {
         "company": "ORANO FEDERAL SERVICES LLC",
@@ -95,11 +95,11 @@
       },
       {
         "company": "GAP SOLUTIONS, INC.",
-        "records": 97
+        "records": 98
       },
       {
         "company": "CARAHSOFT TECHNOLOGY CORP",
-        "records": 77
+        "records": 78
       },
       {
         "company": "GUIDEHOUSE DIGITAL LLC",

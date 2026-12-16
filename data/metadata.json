@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T05:04:10Z",
+  "last_updated": "2026-12-16T20:19:12Z",
   "sources_checked": [
     "War.gov",
     "USAspending",
@@ -29,25 +29,25 @@
       "browser_attempts": 13,
       "browser_successes": 0,
       "structured_fallback_status": 200,
-      "structured_fallback_awards": 18,
-      "unresolved_announcements": 12,
+      "structured_fallback_awards": 25,
+      "unresolved_announcements": 11,
       "status": "partial",
-      "records_retrieved": 18,
-      "moco_matches": 3
+      "records_retrieved": 25,
+      "moco_matches": 5
     },
     "usaspending": {
       "status": "success",
-      "records_retrieved": 233,
+      "records_retrieved": 281,
       "known_company_matches": 5,
-      "county_discovery_matches": 129,
-      "place_of_performance_matches": 99,
-      "outside_company_performance_matches": 99,
+      "county_discovery_matches": 149,
+      "place_of_performance_matches": 127,
+      "outside_company_performance_matches": 127,
       "place_of_performance_lookback_days": 7,
-      "new_entities_discovered": 80,
-      "moco_matches": 133
+      "new_entities_discovered": 91,
+      "moco_matches": 153
     },
     "nasa": {
-      "records_retrieved": 1,
+      "records_retrieved": 2,
       "moco_matches": 0
     },
     "diu": {
@@ -72,14 +72,14 @@
       "moco_matches": 0
     }
   },
-  "record_count": 13743,
+  "record_count": 13766,
   "market_counts": {
-    "moco_company": 858,
-    "moco_company_working_in_moco": 6404,
-    "outside_company_working_in_moco": 6481
+    "moco_company_working_in_moco": 6411,
+    "outside_company_working_in_moco": 6491,
+    "moco_company": 864
   },
   "contact_stats": {
-    "companies_examined": 3114,
+    "companies_examined": 3117,
     "company_contacts_found": 2394,
     "named_company_contacts": 2394,
     "company_contacts_with_email": 7,
