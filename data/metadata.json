@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T20:19:12Z",
+  "last_updated": "2026-12-17T17:14:24Z",
   "sources_checked": [
     "War.gov",
     "USAspending",
@@ -24,30 +24,30 @@
       "rss_status": 200,
       "discovery_method": "rss",
       "announcements_discovered": 20,
-      "article_requests": 13,
+      "article_requests": 12,
       "article_http_successes": 0,
-      "browser_attempts": 13,
+      "browser_attempts": 12,
       "browser_successes": 0,
       "structured_fallback_status": 200,
       "structured_fallback_awards": 25,
-      "unresolved_announcements": 11,
+      "unresolved_announcements": 10,
       "status": "partial",
       "records_retrieved": 25,
-      "moco_matches": 5
+      "moco_matches": 0
     },
     "usaspending": {
       "status": "success",
-      "records_retrieved": 281,
+      "records_retrieved": 276,
       "known_company_matches": 5,
-      "county_discovery_matches": 149,
-      "place_of_performance_matches": 127,
-      "outside_company_performance_matches": 127,
+      "county_discovery_matches": 141,
+      "place_of_performance_matches": 130,
+      "outside_company_performance_matches": 130,
       "place_of_performance_lookback_days": 7,
-      "new_entities_discovered": 91,
-      "moco_matches": 153
+      "new_entities_discovered": 95,
+      "moco_matches": 145
     },
     "nasa": {
-      "records_retrieved": 2,
+      "records_retrieved": 1,
       "moco_matches": 0
     },
     "diu": {
@@ -72,14 +72,14 @@
       "moco_matches": 0
     }
   },
-  "record_count": 13766,
+  "record_count": 13803,
   "market_counts": {
-    "moco_company_working_in_moco": 6411,
-    "outside_company_working_in_moco": 6491,
-    "moco_company": 864
+    "outside_company_working_in_moco": 6503,
+    "moco_company_working_in_moco": 6421,
+    "moco_company": 879
   },
   "contact_stats": {
-    "companies_examined": 3117,
+    "companies_examined": 3126,
     "company_contacts_found": 2394,
     "named_company_contacts": 2394,
     "company_contacts_with_email": 7,
