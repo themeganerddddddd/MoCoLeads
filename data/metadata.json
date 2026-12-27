@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26T16:52:42Z",
+  "last_updated": "2026-12-27T17:24:31Z",
   "sources_checked": [
     "War.gov",
     "USAspending",
@@ -37,11 +37,11 @@
     },
     "usaspending": {
       "status": "success",
-      "records_retrieved": 212,
+      "records_retrieved": 211,
       "known_company_matches": 4,
-      "county_discovery_matches": 124,
-      "place_of_performance_matches": 84,
-      "outside_company_performance_matches": 83,
+      "county_discovery_matches": 125,
+      "place_of_performance_matches": 82,
+      "outside_company_performance_matches": 82,
       "place_of_performance_lookback_days": 7,
       "new_entities_discovered": 80,
       "moco_matches": 129
