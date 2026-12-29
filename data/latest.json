@@ -1,5 +1,324 @@
 [
   {
+    "id": "moco-a74e887e4086c63b",
+    "announcement_date": "2026-12-28",
+    "action_date": "2026-12-28",
+    "company": {
+      "company_id": "name-business-integra-technology-solutions",
+      "canonical_name": "Business Integra Technology Solutions Inc.",
+      "legal_name": "Business Integra Technology Solutions Inc.",
+      "uei": null,
+      "ultimate_parent": null,
+      "hq_city": "Bethesda",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.85,
+      "moco_city": "Bethesda",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.85
+    },
+    "award": {
+      "amount": 1.4,
+      "amount_display": "$1",
+      "agency": "Department of Defense",
+      "subagency": "Washington Headquarters Services",
+      "contract_number": "HQ003427DE004",
+      "award_id": null,
+      "description": "Abacus Technology Corp., Chevy Chase, Maryland (HQ003427DE001); Innovation Pathways LLC, Hampton, Virginia (HQ003427DE002); NOU Systems Inc., Huntsville, AL (HQ003427DE003); Business Integra Technology Solutions Inc., Bethesda, Maryland (HQ003427DE004); CORE4CE LLC, Arlington, Virginia (HQ003427DE005); Logic Gate JV LLC, Chantilly, Virginia (HQ003427DE006) were awarded a Multiple Award Indefinite Delivery, Indefinite Quantity contract with a shared ceiling of $1.4 billion for non-personal services to provide Research, Development, Test, and Evaluation Engineering and Technical Support Services. Work locations will be performed at the Pentagon, the Mark Center, other areas in the National Capital Region, and Contractor specified sites. The estimated contract completion date is Jan. 31, 2031. The amount of this contract is $1,423,793,386.00. The total amount of the contract if all options are exercised is $1,423,793,386.00. Funds in the amount of $3,000 per awardee are being obligated at the time of the award. The contracting activity is Washington Headquarters Services, Arlington, Virginia.",
+      "naics": null,
+      "psc": null,
+      "award_type": "Contract",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": "Contract",
+      "contract_type": "multiple award",
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": "Abacus Technology Corp., Chevy Chase, Maryland (HQ003427DE001); Innovation Pathways LLC, Hampton, Virginia (HQ003427DE002); NOU Systems Inc., Huntsville, AL (HQ003427DE003); Business Integra Technology Solutions Inc., Bethesda, Maryland (HQ003427DE004); CORE4CE LLC, Arlington, Virginia (HQ003427DE005); Logic Gate JV LLC, Chantilly, Virginia (HQ003427DE006) were awarded a Multiple Award Indefinite Delivery, Indefinite Quantity contract with a shared ceiling of $1.4 billion for non-personal services to provide Research, Development, Test, and Evaluation Engineering and Technical Support Services. Work locations will be performed at the Pentagon, the Mark Center, other areas in the National Capital Region, and Contractor specified sites. The estimated contract completion date is Jan. 31, 2031. The amount of this contract is $1,423,793,386.00. The total amount of the contract if all options are exercised is $1,423,793,386.00. Funds in the amount of $3,000 per awardee are being obligated at the time of the award. The contracting activity is Washington Headquarters Services, Arlington, Virginia."
+    },
+    "location": {
+      "recipient_location": "Bethesda, Maryland",
+      "place_of_performance": null,
+      "work_locations": [],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.85,
+        "reason": "official recipient city: Bethesda, Maryland"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Defense",
+      "secondary": []
+    },
+    "source": {
+      "name": "War.gov",
+      "source_type": "announcement",
+      "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+      "retrieved_at": "2026-12-29T18:51:48Z",
+      "announcement_date": "2026-12-28",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "War.gov",
+        "source_type": "announcement",
+        "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+        "retrieved_at": "2026-12-29T18:51:48Z",
+        "announcement_date": "2026-12-28",
+        "primary": true
+      },
+      {
+        "name": "Pipeworx",
+        "source_type": "retrieval_fallback",
+        "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
+        "retrieved_at": "2026-12-29T18:51:48Z",
+        "announcement_date": "2026-12-28",
+        "primary": false
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": null,
+      "federal": null
+    },
+    "retrieval": {
+      "discovery_method": "war_rss",
+      "content_method": "pipeworx_fallback"
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-a3fba9c7de91c82e",
+    "announcement_date": "2026-12-28",
+    "action_date": "2026-12-28",
+    "company": {
+      "company_id": "name-abacus-technology",
+      "canonical_name": "Abacus Technology Corp.",
+      "legal_name": "Abacus Technology Corp.",
+      "uei": null,
+      "ultimate_parent": null,
+      "hq_city": "Chevy Chase",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": false,
+      "hq_status": "local_entity",
+      "hq_confidence": 0.85,
+      "moco_city": "Chevy Chase",
+      "moco_basis": "federal_recipient_address",
+      "moco_confidence": 0.85
+    },
+    "award": {
+      "amount": 1.4,
+      "amount_display": "$1",
+      "agency": "Department of Defense",
+      "subagency": "Washington Headquarters Services",
+      "contract_number": "HQ003427DE001",
+      "award_id": null,
+      "description": "Abacus Technology Corp., Chevy Chase, Maryland (HQ003427DE001); Innovation Pathways LLC, Hampton, Virginia (HQ003427DE002); NOU Systems Inc., Huntsville, AL (HQ003427DE003); Business Integra Technology Solutions Inc., Bethesda, Maryland (HQ003427DE004); CORE4CE LLC, Arlington, Virginia (HQ003427DE005); Logic Gate JV LLC, Chantilly, Virginia (HQ003427DE006) were awarded a Multiple Award Indefinite Delivery, Indefinite Quantity contract with a shared ceiling of $1.4 billion for non-personal services to provide Research, Development, Test, and Evaluation Engineering and Technical Support Services. Work locations will be performed at the Pentagon, the Mark Center, other areas in the National Capital Region, and Contractor specified sites. The estimated contract completion date is Jan. 31, 2031. The amount of this contract is $1,423,793,386.00. The total amount of the contract if all options are exercised is $1,423,793,386.00. Funds in the amount of $3,000 per awardee are being obligated at the time of the award. The contracting activity is Washington Headquarters Services, Arlington, Virginia.",
+      "naics": null,
+      "psc": null,
+      "award_type": "Contract",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": "Contract",
+      "contract_type": "multiple award",
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": null,
+      "funding": [],
+      "raw_description": "Abacus Technology Corp., Chevy Chase, Maryland (HQ003427DE001); Innovation Pathways LLC, Hampton, Virginia (HQ003427DE002); NOU Systems Inc., Huntsville, AL (HQ003427DE003); Business Integra Technology Solutions Inc., Bethesda, Maryland (HQ003427DE004); CORE4CE LLC, Arlington, Virginia (HQ003427DE005); Logic Gate JV LLC, Chantilly, Virginia (HQ003427DE006) were awarded a Multiple Award Indefinite Delivery, Indefinite Quantity contract with a shared ceiling of $1.4 billion for non-personal services to provide Research, Development, Test, and Evaluation Engineering and Technical Support Services. Work locations will be performed at the Pentagon, the Mark Center, other areas in the National Capital Region, and Contractor specified sites. The estimated contract completion date is Jan. 31, 2031. The amount of this contract is $1,423,793,386.00. The total amount of the contract if all options are exercised is $1,423,793,386.00. Funds in the amount of $3,000 per awardee are being obligated at the time of the award. The contracting activity is Washington Headquarters Services, Arlington, Virginia."
+    },
+    "location": {
+      "recipient_location": "Chevy Chase, Maryland",
+      "place_of_performance": null,
+      "work_locations": [],
+      "recipient_moco_evidence": {
+        "basis": "federal_recipient_address",
+        "confidence": 0.85,
+        "reason": "official recipient city: Chevy Chase, Maryland"
+      },
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Defense",
+      "secondary": []
+    },
+    "source": {
+      "name": "War.gov",
+      "source_type": "announcement",
+      "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+      "retrieved_at": "2026-12-29T18:51:48Z",
+      "announcement_date": "2026-12-28",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "War.gov",
+        "source_type": "announcement",
+        "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+        "retrieved_at": "2026-12-29T18:51:48Z",
+        "announcement_date": "2026-12-28",
+        "primary": true
+      },
+      {
+        "name": "Pipeworx",
+        "source_type": "retrieval_fallback",
+        "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
+        "retrieved_at": "2026-12-29T18:51:48Z",
+        "announcement_date": "2026-12-28",
+        "primary": false
+      }
+    ],
+    "match": {
+      "method": "federal_recipient_address",
+      "registry_company_id": null
+    },
+    "contacts": {
+      "company": null,
+      "federal": null
+    },
+    "retrieval": {
+      "discovery_method": "war_rss",
+      "content_method": "pipeworx_fallback"
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
+    "id": "moco-873fddeba8e76c44",
+    "announcement_date": "2026-12-28",
+    "action_date": "2026-12-28",
+    "company": {
+      "company_id": "lockheed-martin",
+      "canonical_name": "Lockheed Martin",
+      "legal_name": "Lockheed Martin Corporation",
+      "uei": "NMHFLDYJJ4C5",
+      "ultimate_parent": null,
+      "hq_city": "Bethesda",
+      "hq_state": "MD",
+      "hq_county": "Montgomery County",
+      "hq_verified": true,
+      "hq_status": "verified",
+      "hq_confidence": 1.0,
+      "moco_city": "Bethesda",
+      "moco_basis": "verified_hq",
+      "moco_confidence": 1.0
+    },
+    "award": {
+      "amount": 100000000,
+      "amount_display": "$100M",
+      "agency": "Department of Defense",
+      "subagency": "Navy",
+      "contract_number": "N0001927D1009",
+      "award_id": null,
+      "description": "Lockheed Martin Corp., Lockheed Martin Aeronautics Co., Fort Worth, Texas, is awarded a $100,000,000 cost-plus-fixed-fee, indefinite-delivery/indefinite-quantity contract (N0001927D1009) to provide for development and modernization services for the F-35 Lightning II Operational Data Integrated Network. The work is intended to build on the existing system and modernize the software and underlying technology that support F-35 maintenance. Work will be performed in Orlando, Florida, and is expected to be completed in December 2031. No funds will be obligated at the time of award; funds will be obligated on individual orders as they are issued. This contract was not competitively procured. Naval Air Systems Command, Patuxent River, Maryland, is the contracting activity.",
+      "naics": null,
+      "psc": null,
+      "award_type": "Contract",
+      "expected_completion": null,
+      "expected_completion_date": null,
+      "award_date": null,
+      "action_type": "Contract",
+      "contract_type": "IDIQ",
+      "modification_number": null,
+      "ceiling_value": null,
+      "obligated_amount": null,
+      "funds_obligated": null,
+      "cumulative_value": null,
+      "previous_cumulative_value": null,
+      "contracting_activity": "Naval Air Systems Command, Patuxent River, Maryland,",
+      "funding": [],
+      "raw_description": "Lockheed Martin Corp., Lockheed Martin Aeronautics Co., Fort Worth, Texas, is awarded a $100,000,000 cost-plus-fixed-fee, indefinite-delivery/indefinite-quantity contract (N0001927D1009) to provide for development and modernization services for the F-35 Lightning II Operational Data Integrated Network. The work is intended to build on the existing system and modernize the software and underlying technology that support F-35 maintenance. Work will be performed in Orlando, Florida, and is expected to be completed in December 2031. No funds will be obligated at the time of award; funds will be obligated on individual orders as they are issued. This contract was not competitively procured. Naval Air Systems Command, Patuxent River, Maryland, is the contracting activity."
+    },
+    "location": {
+      "recipient_location": "Lockheed Martin Aeronautics Co., Fort Worth, Texas",
+      "place_of_performance": "Orlando, Florida",
+      "work_locations": [
+        "Orlando, Florida"
+      ],
+      "recipient_moco_evidence": null,
+      "performance_moco_evidence": null
+    },
+    "classification": {
+      "primary": "Defense Technology",
+      "secondary": [
+        "Software / IT"
+      ]
+    },
+    "source": {
+      "name": "War.gov",
+      "source_type": "announcement",
+      "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+      "retrieved_at": "2026-12-29T18:51:48Z",
+      "announcement_date": "2026-12-28",
+      "primary": true
+    },
+    "sources": [
+      {
+        "name": "War.gov",
+        "source_type": "announcement",
+        "source_url": "https://www.war.gov/News/Contracts/Contract/Article/4686260/contracts-for-dec-28-2026/",
+        "retrieved_at": "2026-12-29T18:51:48Z",
+        "announcement_date": "2026-12-28",
+        "primary": true
+      },
+      {
+        "name": "Pipeworx",
+        "source_type": "retrieval_fallback",
+        "source_url": "https://pipeworx.io/packs/dod-contract-announcements/",
+        "retrieved_at": "2026-12-29T18:51:48Z",
+        "announcement_date": "2026-12-28",
+        "primary": false
+      }
+    ],
+    "match": {
+      "method": "exact_name",
+      "registry_company_id": "lockheed-martin"
+    },
+    "contacts": {
+      "company": {
+        "name": "Alliant 2 Federal Contracting",
+        "title": "Federal contract contact",
+        "email": "Alliant2.gr-lm@lmco.com",
+        "phone": "(703) 367-6636",
+        "contact_type": "federal_contracting",
+        "contact_quality": "high",
+        "source_name": "GSA eLibrary",
+        "source_url": "https://www.gsaelibrary.gsa.gov/ElibMain/contractorInfo.do?contractNumber=47QTCK18D0002&contractorName=LOCKHEED+MARTIN+CORPORATION&executeQuery=YES",
+        "verified_date": "2026-10-08"
+      },
+      "federal": null
+    },
+    "retrieval": {
+      "discovery_method": "war_rss",
+      "content_method": "pipeworx_fallback"
+    },
+    "market_relationship": "moco_company",
+    "recipient_in_moco": true,
+    "performance_in_moco": false
+  },
+  {
     "id": "moco-9fcbeeb239ddb8a9",
     "announcement_date": "2026-12-24",
     "action_date": "2026-12-24",
@@ -75,7 +394,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H71025P00966_7527_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-24",
         "primary": true
       },
@@ -83,7 +402,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H71025P00989_7527_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-24",
         "primary": false
       },
@@ -91,7 +410,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H71025P00987_7527_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-24",
         "primary": false
       },
@@ -99,7 +418,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H71025P00990_7527_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-24",
         "primary": false
       }
@@ -202,7 +521,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_80GSFC23CA041_8000_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -305,7 +624,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1331L527F0042_1301_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -408,7 +727,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C25227F0059_3600_36F79725D0054_3600/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -511,7 +830,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_15JPSS27F00000194_1501_GS35F0511T_4730/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -618,7 +937,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_15B10927F00000028_1540_36F79726D0023_3600/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -721,7 +1040,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70US0924C70093765_7009_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -828,7 +1147,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M220PNCNS0618_1330_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -935,7 +1254,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_205AE925F00048_2050_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -1042,7 +1361,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47QSSC27F2XLZ_4732_47QSSC26A000H_4732/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -1145,7 +1464,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2031JW25F00040_2046_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -1248,7 +1567,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_2032L225F00012_2050_NNG15SC71B_8000/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -1351,7 +1670,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_DOCYB132315CN0020_1323_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -1454,7 +1773,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_47QACB27F0014_4732_80TECH26D2106_8000/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -1557,7 +1876,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1331L527F0089_1301_1331L525A13OS0014_1301/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -1660,7 +1979,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C26025P0124_3600_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -1763,7 +2082,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H71025P00965_7527_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       },
@@ -1886,7 +2205,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_70T01027F8404N003_7013_70RDAD22A00000003_7001/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -1989,7 +2308,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_75H71024P01389_7527_-NONE-_-NONE-/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -2092,7 +2411,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_36C25926N0447_3600_36C10X24D0006_3600/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -2195,7 +2514,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_68HE0319F0050_6800_68HE0319D0005_6800/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -2298,7 +2617,7 @@
         "name": "USAspending",
         "source_type": "structured_award",
         "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M323FNFFN0159_1330_47QTCA19D00D9_4732/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
+        "retrieved_at": "2026-12-29T18:51:48Z",
         "announcement_date": "2026-12-23",
         "primary": true
       }
@@ -2324,318 +2643,5 @@
     "market_relationship": "moco_company",
     "recipient_in_moco": true,
     "performance_in_moco": false
-  },
-  {
-    "id": "moco-19fee80e23ad10a2",
-    "announcement_date": "2026-12-23",
-    "action_date": "2026-12-23",
-    "company": {
-      "company_id": "uei-gr37ullyklk9",
-      "canonical_name": "CAMEO CONSULTING GROUP LLC",
-      "legal_name": "CAMEO CONSULTING GROUP LLC",
-      "uei": "GR37ULLYKLK9",
-      "ultimate_parent": null,
-      "hq_city": "ROCKVILLE",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "ROCKVILLE",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": 35021.42,
-      "amount_display": "$35K",
-      "agency": "Department of Energy",
-      "subagency": "Department of Energy",
-      "contract_number": "89303924FEM000285",
-      "award_id": "89303924FEM000285",
-      "description": "THE PURPOSE OF THIS MODIFICATION IS TO EXTEND THE PERIOD OF PERFORMANCE END DATE OF OPTION PERIOD TWO FROM 01/31/2027 TO 07/30/2027 AND INCREMENTALLY FUND $35,021.42 TO CLIN 20001 WHICH THE CONTRACTOR EXCEEDS AT THEIR OWN RISK.",
-      "naics": "541611",
-      "psc": "R699",
-      "award_type": "BPA CALL",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "ROCKVILLE, MD",
-      "place_of_performance": "RICHLAND, WA",
-      "work_locations": [
-        "RICHLAND, WA"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": null
-    },
-    "classification": {
-      "primary": "Professional Services",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_89303924FEM000285_8900_89303923AEM000017_8900/",
-      "retrieved_at": "2026-12-25T17:48:47Z",
-      "announcement_date": "2026-12-23",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_89303924FEM000285_8900_89303923AEM000017_8900/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
-        "announcement_date": "2026-12-23",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Paul Capon",
-        "title": "Mr.",
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/GR37ULLYKLK9/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company",
-    "recipient_in_moco": true,
-    "performance_in_moco": false
-  },
-  {
-    "id": "moco-19145baf5332bc20",
-    "announcement_date": "2026-12-23",
-    "action_date": "2026-12-23",
-    "company": {
-      "company_id": "uei-cge8abmzlzn9",
-      "canonical_name": "ADVANCED COMPUTER CONCEPTS, INC.",
-      "legal_name": "ADVANCED COMPUTER CONCEPTS, INC.",
-      "uei": "CGE8ABMZLZN9",
-      "ultimate_parent": null,
-      "hq_city": "MC LEAN",
-      "hq_state": null,
-      "hq_county": null,
-      "hq_verified": false,
-      "hq_status": "not_moco",
-      "hq_confidence": 0.0,
-      "moco_city": "MC LEAN",
-      "moco_basis": null,
-      "moco_confidence": 0.0
-    },
-    "award": {
-      "amount": 66256.3,
-      "amount_display": "$66.3K",
-      "agency": "Department of Commerce",
-      "subagency": "National Oceanic and Atmospheric Administration",
-      "contract_number": "1305M427F0016",
-      "award_id": "1305M427F0016",
-      "description": "ACQUIRE 341 SOFTWARE-AS-A-SERVICE (SAAS) USER LICENSES FOR AN ENTERPRISE VISUAL COLLABORATION SOLUTION (MIRO OR EQUAL) TO ENABLE REAL-TIME COLLABORATION AMONG INTERNAL NOAA PERSONNEL AND EXTERNAL STAKEHOLDERS.",
-      "naics": "541519",
-      "psc": "7A21",
-      "award_type": "DELIVERY ORDER",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "MC LEAN, VA",
-      "place_of_performance": "SILVER SPRING, MD",
-      "work_locations": [
-        "SILVER SPRING, MD"
-      ],
-      "recipient_moco_evidence": null,
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Software / IT",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M427F0016_1330_NNG15SD60B_8000/",
-      "retrieved_at": "2026-12-25T17:48:47Z",
-      "announcement_date": "2026-12-23",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_1305M427F0016_1330_NNG15SD60B_8000/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
-        "announcement_date": "2026-12-23",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": null,
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Azher Salikuddin",
-        "title": null,
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/CGE8ABMZLZN9/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "outside_company_working_in_moco",
-    "recipient_in_moco": false,
-    "performance_in_moco": true
-  },
-  {
-    "id": "moco-11ff11786ed07e77",
-    "announcement_date": "2026-12-23",
-    "action_date": "2026-12-23",
-    "company": {
-      "company_id": "uei-nanqlbfht5e1",
-      "canonical_name": "ACCELGOV LLC",
-      "legal_name": "ACCELGOV LLC",
-      "uei": "NANQLBFHT5E1",
-      "ultimate_parent": null,
-      "hq_city": "BETHESDA",
-      "hq_state": "MD",
-      "hq_county": "Montgomery County",
-      "hq_verified": false,
-      "hq_status": "local_entity",
-      "hq_confidence": 0.95,
-      "moco_city": "BETHESDA",
-      "moco_basis": "federal_recipient_address",
-      "moco_confidence": 0.95
-    },
-    "award": {
-      "amount": 1334591.0,
-      "amount_display": "$1.3M",
-      "agency": "Environmental Protection Agency",
-      "subagency": "Environmental Protection Agency",
-      "contract_number": "68HERF27F0047",
-      "award_id": "68HERF27F0047",
-      "description": "DF01 - MULTI-REGIONAL INFORMATION TECHNOLOGY (IT) SUPPORT SERVICES (MRITSS)",
-      "naics": "541511",
-      "psc": "DF01",
-      "award_type": "BPA CALL",
-      "expected_completion": null,
-      "expected_completion_date": null,
-      "award_date": null,
-      "action_type": null,
-      "contract_type": null,
-      "modification_number": null,
-      "ceiling_value": null,
-      "obligated_amount": null,
-      "funds_obligated": null,
-      "cumulative_value": null,
-      "previous_cumulative_value": null,
-      "contracting_activity": null,
-      "funding": [],
-      "raw_description": null
-    },
-    "location": {
-      "recipient_location": "BETHESDA, MD",
-      "place_of_performance": "BETHESDA, MD",
-      "work_locations": [
-        "BETHESDA, MD"
-      ],
-      "recipient_moco_evidence": {
-        "basis": "federal_recipient_address",
-        "confidence": 0.95,
-        "reason": "Montgomery County recipient FIPS/county"
-      },
-      "performance_moco_evidence": {
-        "basis": "federal_place_of_performance",
-        "confidence": 0.95,
-        "reason": "Montgomery County place of performance FIPS/county"
-      }
-    },
-    "classification": {
-      "primary": "Software / IT",
-      "secondary": []
-    },
-    "source": {
-      "name": "USAspending",
-      "source_type": "structured_award",
-      "source_url": "https://www.usaspending.gov/award/CONT_AWD_68HERF27F0047_6800_68HE0925A0001_6800/",
-      "retrieved_at": "2026-12-25T17:48:47Z",
-      "announcement_date": "2026-12-23",
-      "primary": true
-    },
-    "sources": [
-      {
-        "name": "USAspending",
-        "source_type": "structured_award",
-        "source_url": "https://www.usaspending.gov/award/CONT_AWD_68HERF27F0047_6800_68HE0925A0001_6800/",
-        "retrieved_at": "2026-12-28T21:31:13Z",
-        "announcement_date": "2026-12-23",
-        "primary": true
-      }
-    ],
-    "match": {
-      "method": "federal_recipient_address",
-      "registry_company_id": null
-    },
-    "contacts": {
-      "company": {
-        "name": "Supreet JUNEJA",
-        "title": null,
-        "email": null,
-        "phone": null,
-        "contact_type": "governmentbusinesspoc",
-        "contact_quality": "medium",
-        "source_name": "SAM.gov Entity Management",
-        "source_url": "https://sam.gov/entity/NANQLBFHT5E1/coreData?status=Active",
-        "verified_date": null
-      },
-      "federal": null
-    },
-    "market_relationship": "moco_company_working_in_moco",
-    "recipient_in_moco": true,
-    "performance_in_moco": true
   }
 ]
